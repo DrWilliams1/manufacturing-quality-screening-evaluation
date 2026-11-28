@@ -1,0 +1,4 @@
+method,split,n_cases,failures,average_precision,roc_auc,reviewed,review_fraction,recall,precision,true_positive,false_positive,false_negative,true_negative,threshold,selected_on_validation
+Training-prior baseline,test,359,22,0.06128133704735376,0.5,0,0.0,0.0,,0,0,22,337,inf,False
+Balanced logistic,test,359,22,0.07528197813303203,0.5689236579444295,9,0.025069637883008356,0.0,0.0,0,9,22,328,0.9501619108039597,False
+Balanced Extra Trees,test,359,22,0.09963638033648156,0.6257081197734017,16,0.04456824512534819,0.045454545454545456,0.0625,1,15,21,322,0.2766388077935439,True

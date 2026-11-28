@@ -1,0 +1,1078 @@
+source_row_id,test_time,failure,method,score,flagged,selected_on_validation
+1208,2008-10-01 00:20:00,0,Training-prior baseline,0.10517799352750809,False,False
+1209,2008-10-01 01:11:00,0,Training-prior baseline,0.10517799352750809,False,False
+1210,2008-10-01 02:53:00,0,Training-prior baseline,0.10517799352750809,False,False
+1211,2008-10-01 05:56:00,1,Training-prior baseline,0.10517799352750809,False,False
+1212,2008-10-01 07:19:00,0,Training-prior baseline,0.10517799352750809,False,False
+1213,2008-10-01 07:28:00,0,Training-prior baseline,0.10517799352750809,False,False
+1214,2008-10-01 08:15:00,0,Training-prior baseline,0.10517799352750809,False,False
+1215,2008-10-01 09:15:00,0,Training-prior baseline,0.10517799352750809,False,False
+1216,2008-10-01 09:16:00,0,Training-prior baseline,0.10517799352750809,False,False
+1217,2008-10-01 14:22:00,0,Training-prior baseline,0.10517799352750809,False,False
+1218,2008-10-01 15:16:00,0,Training-prior baseline,0.10517799352750809,False,False
+1219,2008-10-01 16:43:00,0,Training-prior baseline,0.10517799352750809,False,False
+1220,2008-10-01 19:57:00,0,Training-prior baseline,0.10517799352750809,False,False
+1221,2008-10-01 21:15:00,0,Training-prior baseline,0.10517799352750809,False,False
+1222,2008-10-01 21:50:00,0,Training-prior baseline,0.10517799352750809,False,False
+1223,2008-10-01 22:47:00,0,Training-prior baseline,0.10517799352750809,False,False
+1224,2008-10-01 23:34:00,0,Training-prior baseline,0.10517799352750809,False,False
+1225,2008-10-02 00:21:00,0,Training-prior baseline,0.10517799352750809,False,False
+1226,2008-10-02 00:22:00,0,Training-prior baseline,0.10517799352750809,False,False
+1227,2008-10-02 03:17:00,1,Training-prior baseline,0.10517799352750809,False,False
+1228,2008-10-02 03:27:00,0,Training-prior baseline,0.10517799352750809,False,False
+1229,2008-10-02 04:11:00,0,Training-prior baseline,0.10517799352750809,False,False
+1230,2008-10-02 04:23:00,0,Training-prior baseline,0.10517799352750809,False,False
+1231,2008-10-02 04:24:00,0,Training-prior baseline,0.10517799352750809,False,False
+1232,2008-10-02 06:49:00,0,Training-prior baseline,0.10517799352750809,False,False
+1233,2008-10-02 07:35:00,0,Training-prior baseline,0.10517799352750809,False,False
+1234,2008-10-02 07:58:00,0,Training-prior baseline,0.10517799352750809,False,False
+1235,2008-10-02 08:24:00,0,Training-prior baseline,0.10517799352750809,False,False
+1236,2008-10-02 08:52:00,0,Training-prior baseline,0.10517799352750809,False,False
+1237,2008-10-02 08:57:00,0,Training-prior baseline,0.10517799352750809,False,False
+1238,2008-10-02 09:10:00,1,Training-prior baseline,0.10517799352750809,False,False
+1239,2008-10-02 09:42:00,0,Training-prior baseline,0.10517799352750809,False,False
+1240,2008-10-02 10:03:00,0,Training-prior baseline,0.10517799352750809,False,False
+1241,2008-10-02 14:07:00,1,Training-prior baseline,0.10517799352750809,False,False
+1242,2008-10-02 14:10:00,1,Training-prior baseline,0.10517799352750809,False,False
+1243,2008-10-02 14:54:00,0,Training-prior baseline,0.10517799352750809,False,False
+1244,2008-10-02 15:10:00,0,Training-prior baseline,0.10517799352750809,False,False
+1245,2008-10-02 15:44:00,0,Training-prior baseline,0.10517799352750809,False,False
+1246,2008-10-02 15:58:00,0,Training-prior baseline,0.10517799352750809,False,False
+1247,2008-10-02 16:32:00,0,Training-prior baseline,0.10517799352750809,False,False
+1248,2008-10-02 16:58:00,0,Training-prior baseline,0.10517799352750809,False,False
+1249,2008-10-02 17:00:00,0,Training-prior baseline,0.10517799352750809,False,False
+1250,2008-10-02 17:19:00,0,Training-prior baseline,0.10517799352750809,False,False
+1251,2008-10-02 19:21:00,0,Training-prior baseline,0.10517799352750809,False,False
+1252,2008-10-02 19:25:00,0,Training-prior baseline,0.10517799352750809,False,False
+1253,2008-10-02 20:54:00,0,Training-prior baseline,0.10517799352750809,False,False
+1254,2008-10-02 21:32:00,1,Training-prior baseline,0.10517799352750809,False,False
+1255,2008-10-02 21:33:00,0,Training-prior baseline,0.10517799352750809,False,False
+1256,2008-10-02 22:23:00,0,Training-prior baseline,0.10517799352750809,False,False
+1257,2008-10-02 22:33:00,0,Training-prior baseline,0.10517799352750809,False,False
+1258,2008-10-02 23:32:00,0,Training-prior baseline,0.10517799352750809,False,False
+1259,2008-10-02 23:32:00,0,Training-prior baseline,0.10517799352750809,False,False
+1260,2008-10-03 00:24:00,0,Training-prior baseline,0.10517799352750809,False,False
+1261,2008-10-03 00:55:00,0,Training-prior baseline,0.10517799352750809,False,False
+1262,2008-10-03 02:41:00,0,Training-prior baseline,0.10517799352750809,False,False
+1263,2008-10-03 03:52:00,0,Training-prior baseline,0.10517799352750809,False,False
+1264,2008-10-03 03:56:00,0,Training-prior baseline,0.10517799352750809,False,False
+1265,2008-10-03 04:49:00,0,Training-prior baseline,0.10517799352750809,False,False
+1266,2008-10-03 05:01:00,0,Training-prior baseline,0.10517799352750809,False,False
+1267,2008-10-03 05:45:00,0,Training-prior baseline,0.10517799352750809,False,False
+1268,2008-10-03 06:15:00,0,Training-prior baseline,0.10517799352750809,False,False
+1269,2008-10-03 08:35:00,0,Training-prior baseline,0.10517799352750809,False,False
+1270,2008-10-03 09:30:00,0,Training-prior baseline,0.10517799352750809,False,False
+1271,2008-10-03 11:40:00,0,Training-prior baseline,0.10517799352750809,False,False
+1272,2008-10-03 12:31:00,0,Training-prior baseline,0.10517799352750809,False,False
+1273,2008-10-03 18:45:00,0,Training-prior baseline,0.10517799352750809,False,False
+1274,2008-10-03 19:23:00,0,Training-prior baseline,0.10517799352750809,False,False
+1275,2008-10-03 19:23:00,0,Training-prior baseline,0.10517799352750809,False,False
+1276,2008-10-03 20:11:00,0,Training-prior baseline,0.10517799352750809,False,False
+1277,2008-10-03 20:26:00,0,Training-prior baseline,0.10517799352750809,False,False
+1278,2008-10-03 20:35:00,0,Training-prior baseline,0.10517799352750809,False,False
+1279,2008-10-03 20:46:00,0,Training-prior baseline,0.10517799352750809,False,False
+1280,2008-10-03 21:15:00,0,Training-prior baseline,0.10517799352750809,False,False
+1281,2008-10-03 21:52:00,0,Training-prior baseline,0.10517799352750809,False,False
+1282,2008-10-03 22:08:00,0,Training-prior baseline,0.10517799352750809,False,False
+1283,2008-10-03 22:53:00,0,Training-prior baseline,0.10517799352750809,False,False
+1284,2008-10-03 23:46:00,0,Training-prior baseline,0.10517799352750809,False,False
+1285,2008-10-04 00:58:00,0,Training-prior baseline,0.10517799352750809,False,False
+1286,2008-10-04 01:49:00,0,Training-prior baseline,0.10517799352750809,False,False
+1287,2008-10-04 02:36:00,0,Training-prior baseline,0.10517799352750809,False,False
+1288,2008-10-04 03:53:00,0,Training-prior baseline,0.10517799352750809,False,False
+1289,2008-10-04 04:12:00,0,Training-prior baseline,0.10517799352750809,False,False
+1290,2008-10-04 04:45:00,0,Training-prior baseline,0.10517799352750809,False,False
+1291,2008-10-04 09:29:00,0,Training-prior baseline,0.10517799352750809,False,False
+1292,2008-10-04 15:16:00,0,Training-prior baseline,0.10517799352750809,False,False
+1293,2008-10-04 16:58:00,0,Training-prior baseline,0.10517799352750809,False,False
+1294,2008-10-04 18:15:00,0,Training-prior baseline,0.10517799352750809,False,False
+1295,2008-10-04 18:25:00,0,Training-prior baseline,0.10517799352750809,False,False
+1296,2008-10-04 18:59:00,0,Training-prior baseline,0.10517799352750809,False,False
+1297,2008-10-04 19:12:00,0,Training-prior baseline,0.10517799352750809,False,False
+1298,2008-10-04 19:47:00,0,Training-prior baseline,0.10517799352750809,False,False
+1299,2008-10-04 19:54:00,0,Training-prior baseline,0.10517799352750809,False,False
+1300,2008-10-04 20:39:00,0,Training-prior baseline,0.10517799352750809,False,False
+1301,2008-10-04 22:06:00,0,Training-prior baseline,0.10517799352750809,False,False
+1302,2008-10-04 23:18:00,1,Training-prior baseline,0.10517799352750809,False,False
+1303,2008-10-05 00:33:00,1,Training-prior baseline,0.10517799352750809,False,False
+1304,2008-10-05 00:33:00,0,Training-prior baseline,0.10517799352750809,False,False
+1305,2008-10-05 01:35:00,0,Training-prior baseline,0.10517799352750809,False,False
+1306,2008-10-05 04:01:00,0,Training-prior baseline,0.10517799352750809,False,False
+1307,2008-10-05 04:20:00,0,Training-prior baseline,0.10517799352750809,False,False
+1308,2008-10-05 04:48:00,0,Training-prior baseline,0.10517799352750809,False,False
+1309,2008-10-05 05:31:00,0,Training-prior baseline,0.10517799352750809,False,False
+1310,2008-10-05 05:53:00,0,Training-prior baseline,0.10517799352750809,False,False
+1311,2008-10-05 06:15:00,0,Training-prior baseline,0.10517799352750809,False,False
+1312,2008-10-05 08:02:00,0,Training-prior baseline,0.10517799352750809,False,False
+1313,2008-10-05 08:40:00,0,Training-prior baseline,0.10517799352750809,False,False
+1314,2008-10-05 09:04:00,0,Training-prior baseline,0.10517799352750809,False,False
+1315,2008-10-05 09:47:00,0,Training-prior baseline,0.10517799352750809,False,False
+1316,2008-10-05 10:00:00,0,Training-prior baseline,0.10517799352750809,False,False
+1317,2008-10-05 10:43:00,0,Training-prior baseline,0.10517799352750809,False,False
+1318,2008-10-05 11:05:00,0,Training-prior baseline,0.10517799352750809,False,False
+1319,2008-10-05 11:30:00,0,Training-prior baseline,0.10517799352750809,False,False
+1320,2008-10-05 12:03:00,0,Training-prior baseline,0.10517799352750809,False,False
+1321,2008-10-05 12:17:00,0,Training-prior baseline,0.10517799352750809,False,False
+1322,2008-10-05 13:49:00,0,Training-prior baseline,0.10517799352750809,False,False
+1323,2008-10-05 14:34:00,0,Training-prior baseline,0.10517799352750809,False,False
+1324,2008-10-05 15:30:00,1,Training-prior baseline,0.10517799352750809,False,False
+1325,2008-10-05 15:35:00,1,Training-prior baseline,0.10517799352750809,False,False
+1326,2008-10-05 16:15:00,0,Training-prior baseline,0.10517799352750809,False,False
+1327,2008-10-05 16:37:00,1,Training-prior baseline,0.10517799352750809,False,False
+1328,2008-10-05 16:49:00,1,Training-prior baseline,0.10517799352750809,False,False
+1329,2008-10-05 18:46:00,1,Training-prior baseline,0.10517799352750809,False,False
+1330,2008-10-05 18:59:00,0,Training-prior baseline,0.10517799352750809,False,False
+1331,2008-10-05 19:45:00,0,Training-prior baseline,0.10517799352750809,False,False
+1332,2008-10-05 20:12:00,0,Training-prior baseline,0.10517799352750809,False,False
+1333,2008-10-05 20:30:00,0,Training-prior baseline,0.10517799352750809,False,False
+1334,2008-10-05 22:13:00,0,Training-prior baseline,0.10517799352750809,False,False
+1335,2008-10-06 00:41:00,0,Training-prior baseline,0.10517799352750809,False,False
+1336,2008-10-06 01:25:00,0,Training-prior baseline,0.10517799352750809,False,False
+1337,2008-10-06 01:27:00,0,Training-prior baseline,0.10517799352750809,False,False
+1338,2008-10-06 01:30:00,0,Training-prior baseline,0.10517799352750809,False,False
+1339,2008-10-06 02:44:00,0,Training-prior baseline,0.10517799352750809,False,False
+1340,2008-10-06 02:49:00,0,Training-prior baseline,0.10517799352750809,False,False
+1341,2008-10-06 03:31:00,0,Training-prior baseline,0.10517799352750809,False,False
+1342,2008-10-06 03:50:00,1,Training-prior baseline,0.10517799352750809,False,False
+1343,2008-10-06 03:57:00,1,Training-prior baseline,0.10517799352750809,False,False
+1344,2008-10-06 04:26:00,0,Training-prior baseline,0.10517799352750809,False,False
+1345,2008-10-06 05:21:00,0,Training-prior baseline,0.10517799352750809,False,False
+1346,2008-10-06 05:24:00,0,Training-prior baseline,0.10517799352750809,False,False
+1347,2008-10-06 06:11:00,0,Training-prior baseline,0.10517799352750809,False,False
+1348,2008-10-06 06:26:00,0,Training-prior baseline,0.10517799352750809,False,False
+1349,2008-10-06 06:49:00,0,Training-prior baseline,0.10517799352750809,False,False
+1350,2008-10-06 07:12:00,0,Training-prior baseline,0.10517799352750809,False,False
+1351,2008-10-06 07:17:00,0,Training-prior baseline,0.10517799352750809,False,False
+1352,2008-10-06 07:35:00,0,Training-prior baseline,0.10517799352750809,False,False
+1353,2008-10-06 07:38:00,0,Training-prior baseline,0.10517799352750809,False,False
+1354,2008-10-06 08:24:00,0,Training-prior baseline,0.10517799352750809,False,False
+1355,2008-10-06 08:57:00,0,Training-prior baseline,0.10517799352750809,False,False
+1356,2008-10-06 09:11:00,0,Training-prior baseline,0.10517799352750809,False,False
+1357,2008-10-06 09:57:00,0,Training-prior baseline,0.10517799352750809,False,False
+1358,2008-10-06 10:07:00,0,Training-prior baseline,0.10517799352750809,False,False
+1359,2008-10-06 11:51:00,0,Training-prior baseline,0.10517799352750809,False,False
+1360,2008-10-06 12:39:00,0,Training-prior baseline,0.10517799352750809,False,False
+1361,2008-10-06 12:42:00,0,Training-prior baseline,0.10517799352750809,False,False
+1362,2008-10-06 13:08:00,0,Training-prior baseline,0.10517799352750809,False,False
+1363,2008-10-06 13:38:00,1,Training-prior baseline,0.10517799352750809,False,False
+1364,2008-10-06 13:55:00,1,Training-prior baseline,0.10517799352750809,False,False
+1365,2008-10-06 15:00:00,1,Training-prior baseline,0.10517799352750809,False,False
+1366,2008-10-06 15:01:00,0,Training-prior baseline,0.10517799352750809,False,False
+1367,2008-10-06 15:52:00,0,Training-prior baseline,0.10517799352750809,False,False
+1368,2008-10-06 16:42:00,0,Training-prior baseline,0.10517799352750809,False,False
+1369,2008-10-06 16:50:00,0,Training-prior baseline,0.10517799352750809,False,False
+1370,2008-10-06 17:26:00,0,Training-prior baseline,0.10517799352750809,False,False
+1371,2008-10-06 17:26:00,0,Training-prior baseline,0.10517799352750809,False,False
+1372,2008-10-06 17:35:00,0,Training-prior baseline,0.10517799352750809,False,False
+1373,2008-10-06 18:54:00,0,Training-prior baseline,0.10517799352750809,False,False
+1374,2008-10-06 18:55:00,0,Training-prior baseline,0.10517799352750809,False,False
+1375,2008-10-06 19:42:00,0,Training-prior baseline,0.10517799352750809,False,False
+1376,2008-10-06 20:02:00,0,Training-prior baseline,0.10517799352750809,False,False
+1377,2008-10-06 20:36:00,0,Training-prior baseline,0.10517799352750809,False,False
+1378,2008-10-06 20:47:00,0,Training-prior baseline,0.10517799352750809,False,False
+1379,2008-10-06 21:46:00,0,Training-prior baseline,0.10517799352750809,False,False
+1380,2008-10-06 21:48:00,0,Training-prior baseline,0.10517799352750809,False,False
+1381,2008-10-06 22:37:00,0,Training-prior baseline,0.10517799352750809,False,False
+1382,2008-10-06 23:03:00,0,Training-prior baseline,0.10517799352750809,False,False
+1383,2008-10-07 01:46:00,0,Training-prior baseline,0.10517799352750809,False,False
+1384,2008-10-07 03:29:00,0,Training-prior baseline,0.10517799352750809,False,False
+1385,2008-10-07 03:39:00,0,Training-prior baseline,0.10517799352750809,False,False
+1386,2008-10-07 07:32:00,0,Training-prior baseline,0.10517799352750809,False,False
+1387,2008-10-07 07:41:00,0,Training-prior baseline,0.10517799352750809,False,False
+1388,2008-10-07 08:25:00,0,Training-prior baseline,0.10517799352750809,False,False
+1389,2008-10-07 08:26:00,0,Training-prior baseline,0.10517799352750809,False,False
+1390,2008-10-07 09:11:00,0,Training-prior baseline,0.10517799352750809,False,False
+1391,2008-10-07 09:20:00,0,Training-prior baseline,0.10517799352750809,False,False
+1392,2008-10-07 09:59:00,0,Training-prior baseline,0.10517799352750809,False,False
+1393,2008-10-07 10:04:00,0,Training-prior baseline,0.10517799352750809,False,False
+1394,2008-10-07 10:10:00,0,Training-prior baseline,0.10517799352750809,False,False
+1395,2008-10-07 10:51:00,0,Training-prior baseline,0.10517799352750809,False,False
+1396,2008-10-07 11:15:00,0,Training-prior baseline,0.10517799352750809,False,False
+1397,2008-10-07 11:16:00,0,Training-prior baseline,0.10517799352750809,False,False
+1398,2008-10-07 11:36:00,0,Training-prior baseline,0.10517799352750809,False,False
+1399,2008-10-07 12:40:00,0,Training-prior baseline,0.10517799352750809,False,False
+1400,2008-10-07 13:10:00,1,Training-prior baseline,0.10517799352750809,False,False
+1401,2008-10-07 13:48:00,0,Training-prior baseline,0.10517799352750809,False,False
+1402,2008-10-07 14:35:00,0,Training-prior baseline,0.10517799352750809,False,False
+1403,2008-10-07 16:32:00,0,Training-prior baseline,0.10517799352750809,False,False
+1404,2008-10-07 17:06:00,0,Training-prior baseline,0.10517799352750809,False,False
+1405,2008-10-07 17:28:00,0,Training-prior baseline,0.10517799352750809,False,False
+1406,2008-10-07 18:39:00,0,Training-prior baseline,0.10517799352750809,False,False
+1407,2008-10-07 19:24:00,0,Training-prior baseline,0.10517799352750809,False,False
+1408,2008-10-07 20:19:00,0,Training-prior baseline,0.10517799352750809,False,False
+1409,2008-10-07 20:39:00,0,Training-prior baseline,0.10517799352750809,False,False
+1410,2008-10-07 20:48:00,0,Training-prior baseline,0.10517799352750809,False,False
+1411,2008-10-08 04:47:00,0,Training-prior baseline,0.10517799352750809,False,False
+1412,2008-10-08 05:35:00,0,Training-prior baseline,0.10517799352750809,False,False
+1413,2008-10-08 05:38:00,0,Training-prior baseline,0.10517799352750809,False,False
+1414,2008-10-08 06:25:00,0,Training-prior baseline,0.10517799352750809,False,False
+1415,2008-10-08 07:10:00,0,Training-prior baseline,0.10517799352750809,False,False
+1416,2008-10-08 07:13:00,0,Training-prior baseline,0.10517799352750809,False,False
+1417,2008-10-08 07:16:00,0,Training-prior baseline,0.10517799352750809,False,False
+1418,2008-10-08 09:01:00,0,Training-prior baseline,0.10517799352750809,False,False
+1419,2008-10-08 09:06:00,0,Training-prior baseline,0.10517799352750809,False,False
+1420,2008-10-08 10:37:00,0,Training-prior baseline,0.10517799352750809,False,False
+1421,2008-10-08 12:11:00,0,Training-prior baseline,0.10517799352750809,False,False
+1422,2008-10-08 13:35:00,0,Training-prior baseline,0.10517799352750809,False,False
+1423,2008-10-08 13:38:00,0,Training-prior baseline,0.10517799352750809,False,False
+1424,2008-10-08 14:48:00,0,Training-prior baseline,0.10517799352750809,False,False
+1425,2008-10-08 15:37:00,0,Training-prior baseline,0.10517799352750809,False,False
+1426,2008-10-08 16:26:00,0,Training-prior baseline,0.10517799352750809,False,False
+1427,2008-10-08 17:14:00,0,Training-prior baseline,0.10517799352750809,False,False
+1428,2008-10-08 17:31:00,0,Training-prior baseline,0.10517799352750809,False,False
+1429,2008-10-08 17:41:00,0,Training-prior baseline,0.10517799352750809,False,False
+1430,2008-10-08 18:22:00,0,Training-prior baseline,0.10517799352750809,False,False
+1431,2008-10-08 20:27:00,0,Training-prior baseline,0.10517799352750809,False,False
+1432,2008-10-08 21:19:00,0,Training-prior baseline,0.10517799352750809,False,False
+1433,2008-10-08 21:45:00,0,Training-prior baseline,0.10517799352750809,False,False
+1434,2008-10-08 22:08:00,0,Training-prior baseline,0.10517799352750809,False,False
+1435,2008-10-08 23:13:00,0,Training-prior baseline,0.10517799352750809,False,False
+1436,2008-10-08 23:50:00,0,Training-prior baseline,0.10517799352750809,False,False
+1437,2008-10-09 00:23:00,0,Training-prior baseline,0.10517799352750809,False,False
+1438,2008-10-09 04:34:00,1,Training-prior baseline,0.10517799352750809,False,False
+1439,2008-10-09 06:06:00,0,Training-prior baseline,0.10517799352750809,False,False
+1440,2008-10-09 07:38:00,0,Training-prior baseline,0.10517799352750809,False,False
+1441,2008-10-09 14:15:00,0,Training-prior baseline,0.10517799352750809,False,False
+1442,2008-10-09 15:04:00,0,Training-prior baseline,0.10517799352750809,False,False
+1443,2008-10-09 15:55:00,1,Training-prior baseline,0.10517799352750809,False,False
+1444,2008-10-09 15:56:00,0,Training-prior baseline,0.10517799352750809,False,False
+1445,2008-10-10 10:05:00,0,Training-prior baseline,0.10517799352750809,False,False
+1446,2008-10-10 10:46:00,0,Training-prior baseline,0.10517799352750809,False,False
+1447,2008-10-10 10:53:00,0,Training-prior baseline,0.10517799352750809,False,False
+1448,2008-10-10 12:30:00,0,Training-prior baseline,0.10517799352750809,False,False
+1449,2008-10-10 15:33:00,0,Training-prior baseline,0.10517799352750809,False,False
+1450,2008-10-10 15:50:00,0,Training-prior baseline,0.10517799352750809,False,False
+1451,2008-10-10 20:02:00,0,Training-prior baseline,0.10517799352750809,False,False
+1452,2008-10-10 21:03:00,0,Training-prior baseline,0.10517799352750809,False,False
+1453,2008-10-10 21:07:00,0,Training-prior baseline,0.10517799352750809,False,False
+1454,2008-10-10 21:16:00,0,Training-prior baseline,0.10517799352750809,False,False
+1455,2008-10-11 02:55:00,0,Training-prior baseline,0.10517799352750809,False,False
+1456,2008-10-11 06:56:00,0,Training-prior baseline,0.10517799352750809,False,False
+1457,2008-10-11 07:38:00,0,Training-prior baseline,0.10517799352750809,False,False
+1458,2008-10-11 07:39:00,0,Training-prior baseline,0.10517799352750809,False,False
+1459,2008-10-11 07:42:00,0,Training-prior baseline,0.10517799352750809,False,False
+1460,2008-10-11 08:27:00,0,Training-prior baseline,0.10517799352750809,False,False
+1461,2008-10-11 14:43:00,0,Training-prior baseline,0.10517799352750809,False,False
+1462,2008-10-11 15:33:00,0,Training-prior baseline,0.10517799352750809,False,False
+1463,2008-10-11 16:25:00,0,Training-prior baseline,0.10517799352750809,False,False
+1464,2008-10-11 23:16:00,0,Training-prior baseline,0.10517799352750809,False,False
+1465,2008-10-11 23:58:00,0,Training-prior baseline,0.10517799352750809,False,False
+1466,2008-10-12 00:57:00,0,Training-prior baseline,0.10517799352750809,False,False
+1467,2008-10-12 01:50:00,0,Training-prior baseline,0.10517799352750809,False,False
+1468,2008-10-12 02:59:00,0,Training-prior baseline,0.10517799352750809,False,False
+1469,2008-10-12 03:21:00,0,Training-prior baseline,0.10517799352750809,False,False
+1470,2008-10-12 03:28:00,0,Training-prior baseline,0.10517799352750809,False,False
+1471,2008-10-12 08:19:00,0,Training-prior baseline,0.10517799352750809,False,False
+1472,2008-10-12 18:47:00,0,Training-prior baseline,0.10517799352750809,False,False
+1473,2008-10-13 03:34:00,0,Training-prior baseline,0.10517799352750809,False,False
+1474,2008-10-13 03:53:00,0,Training-prior baseline,0.10517799352750809,False,False
+1475,2008-10-13 11:27:00,0,Training-prior baseline,0.10517799352750809,False,False
+1476,2008-10-13 12:18:00,0,Training-prior baseline,0.10517799352750809,False,False
+1477,2008-10-13 14:06:00,0,Training-prior baseline,0.10517799352750809,False,False
+1478,2008-10-13 14:29:00,0,Training-prior baseline,0.10517799352750809,False,False
+1479,2008-10-13 14:30:00,0,Training-prior baseline,0.10517799352750809,False,False
+1480,2008-10-13 14:55:00,0,Training-prior baseline,0.10517799352750809,False,False
+1481,2008-10-13 15:42:00,0,Training-prior baseline,0.10517799352750809,False,False
+1482,2008-10-13 15:42:00,0,Training-prior baseline,0.10517799352750809,False,False
+1483,2008-10-13 16:13:00,0,Training-prior baseline,0.10517799352750809,False,False
+1484,2008-10-13 19:17:00,0,Training-prior baseline,0.10517799352750809,False,False
+1485,2008-10-13 19:36:00,0,Training-prior baseline,0.10517799352750809,False,False
+1486,2008-10-13 19:40:00,0,Training-prior baseline,0.10517799352750809,False,False
+1487,2008-10-13 20:10:00,0,Training-prior baseline,0.10517799352750809,False,False
+1488,2008-10-13 20:30:00,0,Training-prior baseline,0.10517799352750809,False,False
+1489,2008-10-13 20:53:00,0,Training-prior baseline,0.10517799352750809,False,False
+1490,2008-10-13 21:20:00,0,Training-prior baseline,0.10517799352750809,False,False
+1491,2008-10-13 21:47:00,0,Training-prior baseline,0.10517799352750809,False,False
+1492,2008-10-13 21:57:00,0,Training-prior baseline,0.10517799352750809,False,False
+1493,2008-10-13 22:48:00,0,Training-prior baseline,0.10517799352750809,False,False
+1494,2008-10-13 22:54:00,0,Training-prior baseline,0.10517799352750809,False,False
+1495,2008-10-14 00:35:00,0,Training-prior baseline,0.10517799352750809,False,False
+1496,2008-10-14 03:21:00,0,Training-prior baseline,0.10517799352750809,False,False
+1497,2008-10-14 03:28:00,0,Training-prior baseline,0.10517799352750809,False,False
+1498,2008-10-14 03:35:00,0,Training-prior baseline,0.10517799352750809,False,False
+1499,2008-10-14 13:13:00,0,Training-prior baseline,0.10517799352750809,False,False
+1500,2008-10-14 13:16:00,0,Training-prior baseline,0.10517799352750809,False,False
+1501,2008-10-14 14:07:00,0,Training-prior baseline,0.10517799352750809,False,False
+1502,2008-10-14 14:15:00,0,Training-prior baseline,0.10517799352750809,False,False
+1503,2008-10-14 14:43:00,0,Training-prior baseline,0.10517799352750809,False,False
+1504,2008-10-14 17:36:00,0,Training-prior baseline,0.10517799352750809,False,False
+1505,2008-10-14 19:15:00,0,Training-prior baseline,0.10517799352750809,False,False
+1506,2008-10-14 20:01:00,0,Training-prior baseline,0.10517799352750809,False,False
+1507,2008-10-14 20:30:00,0,Training-prior baseline,0.10517799352750809,False,False
+1508,2008-10-14 20:48:00,0,Training-prior baseline,0.10517799352750809,False,False
+1509,2008-10-14 21:36:00,0,Training-prior baseline,0.10517799352750809,False,False
+1510,2008-10-14 23:07:00,0,Training-prior baseline,0.10517799352750809,False,False
+1511,2008-10-15 00:03:00,0,Training-prior baseline,0.10517799352750809,False,False
+1512,2008-10-15 00:27:00,0,Training-prior baseline,0.10517799352750809,False,False
+1513,2008-10-15 00:47:00,0,Training-prior baseline,0.10517799352750809,False,False
+1514,2008-10-15 01:52:00,0,Training-prior baseline,0.10517799352750809,False,False
+1515,2008-10-15 01:52:00,0,Training-prior baseline,0.10517799352750809,False,False
+1516,2008-10-15 01:52:00,0,Training-prior baseline,0.10517799352750809,False,False
+1517,2008-10-15 02:40:00,0,Training-prior baseline,0.10517799352750809,False,False
+1518,2008-10-15 02:40:00,0,Training-prior baseline,0.10517799352750809,False,False
+1519,2008-10-15 02:42:00,1,Training-prior baseline,0.10517799352750809,False,False
+1520,2008-10-15 03:24:00,0,Training-prior baseline,0.10517799352750809,False,False
+1521,2008-10-15 04:08:00,0,Training-prior baseline,0.10517799352750809,False,False
+1522,2008-10-15 05:13:00,0,Training-prior baseline,0.10517799352750809,False,False
+1523,2008-10-15 05:16:00,0,Training-prior baseline,0.10517799352750809,False,False
+1524,2008-10-15 06:49:00,0,Training-prior baseline,0.10517799352750809,False,False
+1525,2008-10-15 07:36:00,0,Training-prior baseline,0.10517799352750809,False,False
+1526,2008-10-15 07:55:00,0,Training-prior baseline,0.10517799352750809,False,False
+1527,2008-10-15 08:21:00,0,Training-prior baseline,0.10517799352750809,False,False
+1528,2008-10-15 09:11:00,0,Training-prior baseline,0.10517799352750809,False,False
+1529,2008-10-15 10:00:00,0,Training-prior baseline,0.10517799352750809,False,False
+1530,2008-10-15 12:53:00,0,Training-prior baseline,0.10517799352750809,False,False
+1531,2008-10-15 13:14:00,0,Training-prior baseline,0.10517799352750809,False,False
+1532,2008-10-15 13:16:00,0,Training-prior baseline,0.10517799352750809,False,False
+1533,2008-10-15 14:08:00,0,Training-prior baseline,0.10517799352750809,False,False
+1534,2008-10-15 15:11:00,0,Training-prior baseline,0.10517799352750809,False,False
+1535,2008-10-15 16:24:00,0,Training-prior baseline,0.10517799352750809,False,False
+1536,2008-10-15 17:19:00,0,Training-prior baseline,0.10517799352750809,False,False
+1537,2008-10-15 18:16:00,0,Training-prior baseline,0.10517799352750809,False,False
+1538,2008-10-15 19:15:00,0,Training-prior baseline,0.10517799352750809,False,False
+1539,2008-10-15 19:24:00,0,Training-prior baseline,0.10517799352750809,False,False
+1540,2008-10-15 21:44:00,0,Training-prior baseline,0.10517799352750809,False,False
+1541,2008-10-15 22:45:00,0,Training-prior baseline,0.10517799352750809,False,False
+1542,2008-10-15 22:54:00,0,Training-prior baseline,0.10517799352750809,False,False
+1543,2008-10-15 23:00:00,0,Training-prior baseline,0.10517799352750809,False,False
+1544,2008-10-15 23:45:00,0,Training-prior baseline,0.10517799352750809,False,False
+1545,2008-10-16 02:16:00,0,Training-prior baseline,0.10517799352750809,False,False
+1546,2008-10-16 02:16:00,0,Training-prior baseline,0.10517799352750809,False,False
+1547,2008-10-16 02:17:00,0,Training-prior baseline,0.10517799352750809,False,False
+1548,2008-10-16 02:22:00,0,Training-prior baseline,0.10517799352750809,False,False
+1549,2008-10-16 02:55:00,0,Training-prior baseline,0.10517799352750809,False,False
+1550,2008-10-16 03:56:00,0,Training-prior baseline,0.10517799352750809,False,False
+1551,2008-10-16 04:02:00,0,Training-prior baseline,0.10517799352750809,False,False
+1552,2008-10-16 04:02:00,0,Training-prior baseline,0.10517799352750809,False,False
+1553,2008-10-16 04:04:00,0,Training-prior baseline,0.10517799352750809,False,False
+1554,2008-10-16 04:47:00,0,Training-prior baseline,0.10517799352750809,False,False
+1555,2008-10-16 04:50:00,0,Training-prior baseline,0.10517799352750809,False,False
+1556,2008-10-16 04:54:00,0,Training-prior baseline,0.10517799352750809,False,False
+1557,2008-10-16 05:08:00,0,Training-prior baseline,0.10517799352750809,False,False
+1558,2008-10-16 05:13:00,0,Training-prior baseline,0.10517799352750809,False,False
+1559,2008-10-16 05:44:00,0,Training-prior baseline,0.10517799352750809,False,False
+1560,2008-10-16 05:58:00,0,Training-prior baseline,0.10517799352750809,False,False
+1561,2008-10-16 15:02:00,0,Training-prior baseline,0.10517799352750809,False,False
+1562,2008-10-16 15:13:00,0,Training-prior baseline,0.10517799352750809,False,False
+1563,2008-10-16 20:49:00,0,Training-prior baseline,0.10517799352750809,False,False
+1564,2008-10-17 05:26:00,0,Training-prior baseline,0.10517799352750809,False,False
+1565,2008-10-17 06:01:00,0,Training-prior baseline,0.10517799352750809,False,False
+1566,2008-10-17 06:07:00,0,Training-prior baseline,0.10517799352750809,False,False
+1208,2008-10-01 00:20:00,0,Balanced logistic,0.9900516028325037,True,False
+1209,2008-10-01 01:11:00,0,Balanced logistic,0.7154693058576169,False,False
+1210,2008-10-01 02:53:00,0,Balanced logistic,0.1476442255404884,False,False
+1211,2008-10-01 05:56:00,1,Balanced logistic,0.036822881108892286,False,False
+1212,2008-10-01 07:19:00,0,Balanced logistic,0.00023354582762607592,False,False
+1213,2008-10-01 07:28:00,0,Balanced logistic,0.008609316542744595,False,False
+1214,2008-10-01 08:15:00,0,Balanced logistic,0.0001949871382101621,False,False
+1215,2008-10-01 09:15:00,0,Balanced logistic,1.3278870759585248e-06,False,False
+1216,2008-10-01 09:16:00,0,Balanced logistic,0.44029010870101654,False,False
+1217,2008-10-01 14:22:00,0,Balanced logistic,0.0008916443130013971,False,False
+1218,2008-10-01 15:16:00,0,Balanced logistic,0.9556462114370472,True,False
+1219,2008-10-01 16:43:00,0,Balanced logistic,0.772828590967462,False,False
+1220,2008-10-01 19:57:00,0,Balanced logistic,0.9242624167537498,False,False
+1221,2008-10-01 21:15:00,0,Balanced logistic,0.7113337924704055,False,False
+1222,2008-10-01 21:50:00,0,Balanced logistic,0.5239867688284097,False,False
+1223,2008-10-01 22:47:00,0,Balanced logistic,2.3338723807045976e-06,False,False
+1224,2008-10-01 23:34:00,0,Balanced logistic,0.008244968796538322,False,False
+1225,2008-10-02 00:21:00,0,Balanced logistic,0.13789233479221502,False,False
+1226,2008-10-02 00:22:00,0,Balanced logistic,0.056102304137237005,False,False
+1227,2008-10-02 03:17:00,1,Balanced logistic,0.16354842440831352,False,False
+1228,2008-10-02 03:27:00,0,Balanced logistic,0.000669181809246068,False,False
+1229,2008-10-02 04:11:00,0,Balanced logistic,0.03101328004980798,False,False
+1230,2008-10-02 04:23:00,0,Balanced logistic,0.007260775129724332,False,False
+1231,2008-10-02 04:24:00,0,Balanced logistic,3.6496181751916866e-05,False,False
+1232,2008-10-02 06:49:00,0,Balanced logistic,0.10399253458366478,False,False
+1233,2008-10-02 07:35:00,0,Balanced logistic,0.00017275622202814528,False,False
+1234,2008-10-02 07:58:00,0,Balanced logistic,7.01961497374262e-05,False,False
+1235,2008-10-02 08:24:00,0,Balanced logistic,0.40244904189777875,False,False
+1236,2008-10-02 08:52:00,0,Balanced logistic,0.00035934739395861317,False,False
+1237,2008-10-02 08:57:00,0,Balanced logistic,0.000697861739414246,False,False
+1238,2008-10-02 09:10:00,1,Balanced logistic,0.0079029405179836,False,False
+1239,2008-10-02 09:42:00,0,Balanced logistic,0.04401764823276376,False,False
+1240,2008-10-02 10:03:00,0,Balanced logistic,0.7160893421352785,False,False
+1241,2008-10-02 14:07:00,1,Balanced logistic,0.25881801005399824,False,False
+1242,2008-10-02 14:10:00,1,Balanced logistic,0.004262682312227584,False,False
+1243,2008-10-02 14:54:00,0,Balanced logistic,0.01220572538514327,False,False
+1244,2008-10-02 15:10:00,0,Balanced logistic,0.003052793748839874,False,False
+1245,2008-10-02 15:44:00,0,Balanced logistic,0.6364091039904896,False,False
+1246,2008-10-02 15:58:00,0,Balanced logistic,0.7467953104612988,False,False
+1247,2008-10-02 16:32:00,0,Balanced logistic,0.0009554601263562583,False,False
+1248,2008-10-02 16:58:00,0,Balanced logistic,0.6117168239952262,False,False
+1249,2008-10-02 17:00:00,0,Balanced logistic,0.862409158761452,False,False
+1250,2008-10-02 17:19:00,0,Balanced logistic,0.021449519669197687,False,False
+1251,2008-10-02 19:21:00,0,Balanced logistic,0.052136914763385674,False,False
+1252,2008-10-02 19:25:00,0,Balanced logistic,0.8848316148210755,False,False
+1253,2008-10-02 20:54:00,0,Balanced logistic,0.009763249904723499,False,False
+1254,2008-10-02 21:32:00,1,Balanced logistic,0.06872865850986119,False,False
+1255,2008-10-02 21:33:00,0,Balanced logistic,0.2440424457552153,False,False
+1256,2008-10-02 22:23:00,0,Balanced logistic,0.20584037207367747,False,False
+1257,2008-10-02 22:33:00,0,Balanced logistic,0.12782073382628384,False,False
+1258,2008-10-02 23:32:00,0,Balanced logistic,0.00021706989297142875,False,False
+1259,2008-10-02 23:32:00,0,Balanced logistic,0.1456350670243422,False,False
+1260,2008-10-03 00:24:00,0,Balanced logistic,0.10672059355007368,False,False
+1261,2008-10-03 00:55:00,0,Balanced logistic,0.9442395690928461,False,False
+1262,2008-10-03 02:41:00,0,Balanced logistic,0.5965689536492939,False,False
+1263,2008-10-03 03:52:00,0,Balanced logistic,0.285799703679019,False,False
+1264,2008-10-03 03:56:00,0,Balanced logistic,0.008342702043461723,False,False
+1265,2008-10-03 04:49:00,0,Balanced logistic,0.08305997216018342,False,False
+1266,2008-10-03 05:01:00,0,Balanced logistic,0.006685263948650629,False,False
+1267,2008-10-03 05:45:00,0,Balanced logistic,0.014735116404270577,False,False
+1268,2008-10-03 06:15:00,0,Balanced logistic,2.2238886152337005e-05,False,False
+1269,2008-10-03 08:35:00,0,Balanced logistic,0.0013471302499408592,False,False
+1270,2008-10-03 09:30:00,0,Balanced logistic,9.579842792937968e-05,False,False
+1271,2008-10-03 11:40:00,0,Balanced logistic,0.01579290934801474,False,False
+1272,2008-10-03 12:31:00,0,Balanced logistic,0.12368354137109314,False,False
+1273,2008-10-03 18:45:00,0,Balanced logistic,0.02332869792933627,False,False
+1274,2008-10-03 19:23:00,0,Balanced logistic,0.001155135748840316,False,False
+1275,2008-10-03 19:23:00,0,Balanced logistic,0.405801605502218,False,False
+1276,2008-10-03 20:11:00,0,Balanced logistic,0.0030211111516686684,False,False
+1277,2008-10-03 20:26:00,0,Balanced logistic,0.004928434897463012,False,False
+1278,2008-10-03 20:35:00,0,Balanced logistic,0.0019054560429329992,False,False
+1279,2008-10-03 20:46:00,0,Balanced logistic,0.0014096127234873028,False,False
+1280,2008-10-03 21:15:00,0,Balanced logistic,0.021939873800092127,False,False
+1281,2008-10-03 21:52:00,0,Balanced logistic,0.002438383075715414,False,False
+1282,2008-10-03 22:08:00,0,Balanced logistic,0.46096574202177204,False,False
+1283,2008-10-03 22:53:00,0,Balanced logistic,5.197450367392864e-05,False,False
+1284,2008-10-03 23:46:00,0,Balanced logistic,0.0011188572566256693,False,False
+1285,2008-10-04 00:58:00,0,Balanced logistic,0.0006706553175140834,False,False
+1286,2008-10-04 01:49:00,0,Balanced logistic,2.696722614097502e-05,False,False
+1287,2008-10-04 02:36:00,0,Balanced logistic,0.05090487671289161,False,False
+1288,2008-10-04 03:53:00,0,Balanced logistic,0.1939116893741185,False,False
+1289,2008-10-04 04:12:00,0,Balanced logistic,8.129817931769849e-05,False,False
+1290,2008-10-04 04:45:00,0,Balanced logistic,0.0425911677710635,False,False
+1291,2008-10-04 09:29:00,0,Balanced logistic,0.00023175343692190937,False,False
+1292,2008-10-04 15:16:00,0,Balanced logistic,0.03500191745021956,False,False
+1293,2008-10-04 16:58:00,0,Balanced logistic,0.02678188336518056,False,False
+1294,2008-10-04 18:15:00,0,Balanced logistic,0.05281479112239385,False,False
+1295,2008-10-04 18:25:00,0,Balanced logistic,0.2827779723681513,False,False
+1296,2008-10-04 18:59:00,0,Balanced logistic,0.00821764602197144,False,False
+1297,2008-10-04 19:12:00,0,Balanced logistic,0.572239856151986,False,False
+1298,2008-10-04 19:47:00,0,Balanced logistic,2.055249204345701e-05,False,False
+1299,2008-10-04 19:54:00,0,Balanced logistic,0.06130849889681906,False,False
+1300,2008-10-04 20:39:00,0,Balanced logistic,0.007084893455639865,False,False
+1301,2008-10-04 22:06:00,0,Balanced logistic,0.005163053214632412,False,False
+1302,2008-10-04 23:18:00,1,Balanced logistic,0.01750668812192285,False,False
+1303,2008-10-05 00:33:00,1,Balanced logistic,0.005607029764424036,False,False
+1304,2008-10-05 00:33:00,0,Balanced logistic,1.0,True,False
+1305,2008-10-05 01:35:00,0,Balanced logistic,0.0003138770014107572,False,False
+1306,2008-10-05 04:01:00,0,Balanced logistic,0.006386255934577285,False,False
+1307,2008-10-05 04:20:00,0,Balanced logistic,1.1970909669521152e-11,False,False
+1308,2008-10-05 04:48:00,0,Balanced logistic,1.0507813477149913e-06,False,False
+1309,2008-10-05 05:31:00,0,Balanced logistic,0.0003808701076639401,False,False
+1310,2008-10-05 05:53:00,0,Balanced logistic,5.729318210119377e-06,False,False
+1311,2008-10-05 06:15:00,0,Balanced logistic,0.1932510432784015,False,False
+1312,2008-10-05 08:02:00,0,Balanced logistic,0.003063462015786978,False,False
+1313,2008-10-05 08:40:00,0,Balanced logistic,9.731141712703733e-05,False,False
+1314,2008-10-05 09:04:00,0,Balanced logistic,6.459888964013419e-10,False,False
+1315,2008-10-05 09:47:00,0,Balanced logistic,0.006591969310018141,False,False
+1316,2008-10-05 10:00:00,0,Balanced logistic,0.00016558854443118003,False,False
+1317,2008-10-05 10:43:00,0,Balanced logistic,0.00499130780725845,False,False
+1318,2008-10-05 11:05:00,0,Balanced logistic,0.0021664874794714833,False,False
+1319,2008-10-05 11:30:00,0,Balanced logistic,5.224438904731927e-10,False,False
+1320,2008-10-05 12:03:00,0,Balanced logistic,1.0,True,False
+1321,2008-10-05 12:17:00,0,Balanced logistic,0.029107900439359926,False,False
+1322,2008-10-05 13:49:00,0,Balanced logistic,0.04788178193438866,False,False
+1323,2008-10-05 14:34:00,0,Balanced logistic,0.00012791586299282638,False,False
+1324,2008-10-05 15:30:00,1,Balanced logistic,0.6922690760650102,False,False
+1325,2008-10-05 15:35:00,1,Balanced logistic,0.0001519282404032639,False,False
+1326,2008-10-05 16:15:00,0,Balanced logistic,0.3540524303588739,False,False
+1327,2008-10-05 16:37:00,1,Balanced logistic,0.0471187093903783,False,False
+1328,2008-10-05 16:49:00,1,Balanced logistic,0.14854143051788576,False,False
+1329,2008-10-05 18:46:00,1,Balanced logistic,0.004553335749702128,False,False
+1330,2008-10-05 18:59:00,0,Balanced logistic,0.006303066384570006,False,False
+1331,2008-10-05 19:45:00,0,Balanced logistic,4.278300120292275e-09,False,False
+1332,2008-10-05 20:12:00,0,Balanced logistic,0.24545403167074167,False,False
+1333,2008-10-05 20:30:00,0,Balanced logistic,0.004090097455688036,False,False
+1334,2008-10-05 22:13:00,0,Balanced logistic,0.018428433812154383,False,False
+1335,2008-10-06 00:41:00,0,Balanced logistic,0.0002544624250881636,False,False
+1336,2008-10-06 01:25:00,0,Balanced logistic,0.00015740511852405329,False,False
+1337,2008-10-06 01:27:00,0,Balanced logistic,0.0004644617182532746,False,False
+1338,2008-10-06 01:30:00,0,Balanced logistic,0.023099817971504812,False,False
+1339,2008-10-06 02:44:00,0,Balanced logistic,0.45473224539892465,False,False
+1340,2008-10-06 02:49:00,0,Balanced logistic,0.0015566135338141202,False,False
+1341,2008-10-06 03:31:00,0,Balanced logistic,0.001316576744684683,False,False
+1342,2008-10-06 03:50:00,1,Balanced logistic,0.0011400408178776603,False,False
+1343,2008-10-06 03:57:00,1,Balanced logistic,0.48274542293047207,False,False
+1344,2008-10-06 04:26:00,0,Balanced logistic,0.06427273020066691,False,False
+1345,2008-10-06 05:21:00,0,Balanced logistic,0.7344845626081039,False,False
+1346,2008-10-06 05:24:00,0,Balanced logistic,0.4745035427264769,False,False
+1347,2008-10-06 06:11:00,0,Balanced logistic,0.0019526284477275418,False,False
+1348,2008-10-06 06:26:00,0,Balanced logistic,0.0010194130590525992,False,False
+1349,2008-10-06 06:49:00,0,Balanced logistic,3.2208018239091404e-05,False,False
+1350,2008-10-06 07:12:00,0,Balanced logistic,3.2547448429773815e-05,False,False
+1351,2008-10-06 07:17:00,0,Balanced logistic,0.0015512993503164858,False,False
+1352,2008-10-06 07:35:00,0,Balanced logistic,3.6272731428300056e-05,False,False
+1353,2008-10-06 07:38:00,0,Balanced logistic,0.012558615551671913,False,False
+1354,2008-10-06 08:24:00,0,Balanced logistic,0.010229278808682631,False,False
+1355,2008-10-06 08:57:00,0,Balanced logistic,0.019036502221934978,False,False
+1356,2008-10-06 09:11:00,0,Balanced logistic,0.005707457660478762,False,False
+1357,2008-10-06 09:57:00,0,Balanced logistic,0.029220962993224,False,False
+1358,2008-10-06 10:07:00,0,Balanced logistic,0.024226808883334356,False,False
+1359,2008-10-06 11:51:00,0,Balanced logistic,0.0010658415914993032,False,False
+1360,2008-10-06 12:39:00,0,Balanced logistic,0.010191346852498296,False,False
+1361,2008-10-06 12:42:00,0,Balanced logistic,0.014544025841482426,False,False
+1362,2008-10-06 13:08:00,0,Balanced logistic,0.021857547692444152,False,False
+1363,2008-10-06 13:38:00,1,Balanced logistic,0.0269249037175469,False,False
+1364,2008-10-06 13:55:00,1,Balanced logistic,0.0005663084863670766,False,False
+1365,2008-10-06 15:00:00,1,Balanced logistic,1.558802193471262e-05,False,False
+1366,2008-10-06 15:01:00,0,Balanced logistic,0.2512954381947797,False,False
+1367,2008-10-06 15:52:00,0,Balanced logistic,0.41576819873140874,False,False
+1368,2008-10-06 16:42:00,0,Balanced logistic,9.95220230604571e-05,False,False
+1369,2008-10-06 16:50:00,0,Balanced logistic,0.004868951539455607,False,False
+1370,2008-10-06 17:26:00,0,Balanced logistic,0.00012586633847119945,False,False
+1371,2008-10-06 17:26:00,0,Balanced logistic,0.42044311935194484,False,False
+1372,2008-10-06 17:35:00,0,Balanced logistic,0.7871305172944949,False,False
+1373,2008-10-06 18:54:00,0,Balanced logistic,0.057349098843669864,False,False
+1374,2008-10-06 18:55:00,0,Balanced logistic,1.4366719699568935e-08,False,False
+1375,2008-10-06 19:42:00,0,Balanced logistic,0.0003866120140909033,False,False
+1376,2008-10-06 20:02:00,0,Balanced logistic,0.09349489460718097,False,False
+1377,2008-10-06 20:36:00,0,Balanced logistic,0.1061983681603865,False,False
+1378,2008-10-06 20:47:00,0,Balanced logistic,0.030981071755869814,False,False
+1379,2008-10-06 21:46:00,0,Balanced logistic,0.015135147534781233,False,False
+1380,2008-10-06 21:48:00,0,Balanced logistic,0.0003955663416510755,False,False
+1381,2008-10-06 22:37:00,0,Balanced logistic,0.14508065837601802,False,False
+1382,2008-10-06 23:03:00,0,Balanced logistic,0.039759217391863416,False,False
+1383,2008-10-07 01:46:00,0,Balanced logistic,0.001467617234541918,False,False
+1384,2008-10-07 03:29:00,0,Balanced logistic,0.00025813965130833507,False,False
+1385,2008-10-07 03:39:00,0,Balanced logistic,0.17178116583488787,False,False
+1386,2008-10-07 07:32:00,0,Balanced logistic,0.045414033780552816,False,False
+1387,2008-10-07 07:41:00,0,Balanced logistic,2.5285649660937042e-05,False,False
+1388,2008-10-07 08:25:00,0,Balanced logistic,0.003393561044293771,False,False
+1389,2008-10-07 08:26:00,0,Balanced logistic,9.116663520842322e-05,False,False
+1390,2008-10-07 09:11:00,0,Balanced logistic,0.0002748676482552695,False,False
+1391,2008-10-07 09:20:00,0,Balanced logistic,0.008310058903770057,False,False
+1392,2008-10-07 09:59:00,0,Balanced logistic,0.06955646976514832,False,False
+1393,2008-10-07 10:04:00,0,Balanced logistic,0.001895086365439667,False,False
+1394,2008-10-07 10:10:00,0,Balanced logistic,0.0019384228253500329,False,False
+1395,2008-10-07 10:51:00,0,Balanced logistic,0.0033288141364419756,False,False
+1396,2008-10-07 11:15:00,0,Balanced logistic,0.7189083943439643,False,False
+1397,2008-10-07 11:16:00,0,Balanced logistic,0.33504418957827425,False,False
+1398,2008-10-07 11:36:00,0,Balanced logistic,0.09297133841045942,False,False
+1399,2008-10-07 12:40:00,0,Balanced logistic,0.43370019434053775,False,False
+1400,2008-10-07 13:10:00,1,Balanced logistic,0.9134434127620813,False,False
+1401,2008-10-07 13:48:00,0,Balanced logistic,0.04361812016198266,False,False
+1402,2008-10-07 14:35:00,0,Balanced logistic,0.011889788295881821,False,False
+1403,2008-10-07 16:32:00,0,Balanced logistic,0.3857786546254428,False,False
+1404,2008-10-07 17:06:00,0,Balanced logistic,2.1826914726127274e-06,False,False
+1405,2008-10-07 17:28:00,0,Balanced logistic,0.3915448021367661,False,False
+1406,2008-10-07 18:39:00,0,Balanced logistic,0.11685206004133032,False,False
+1407,2008-10-07 19:24:00,0,Balanced logistic,0.0006969799930678508,False,False
+1408,2008-10-07 20:19:00,0,Balanced logistic,2.2394791169821385e-10,False,False
+1409,2008-10-07 20:39:00,0,Balanced logistic,0.9576928189273524,True,False
+1410,2008-10-07 20:48:00,0,Balanced logistic,0.12916210308388765,False,False
+1411,2008-10-08 04:47:00,0,Balanced logistic,0.16977683294270635,False,False
+1412,2008-10-08 05:35:00,0,Balanced logistic,0.677801732223116,False,False
+1413,2008-10-08 05:38:00,0,Balanced logistic,0.010921096991421653,False,False
+1414,2008-10-08 06:25:00,0,Balanced logistic,0.009144498799189863,False,False
+1415,2008-10-08 07:10:00,0,Balanced logistic,0.0015015409174429736,False,False
+1416,2008-10-08 07:13:00,0,Balanced logistic,1.9429763148062905e-05,False,False
+1417,2008-10-08 07:16:00,0,Balanced logistic,3.1074275189458055e-05,False,False
+1418,2008-10-08 09:01:00,0,Balanced logistic,7.375099229057891e-09,False,False
+1419,2008-10-08 09:06:00,0,Balanced logistic,0.0002710631918490449,False,False
+1420,2008-10-08 10:37:00,0,Balanced logistic,0.0010350157907314606,False,False
+1421,2008-10-08 12:11:00,0,Balanced logistic,0.00024347226512119873,False,False
+1422,2008-10-08 13:35:00,0,Balanced logistic,0.00011571080407178347,False,False
+1423,2008-10-08 13:38:00,0,Balanced logistic,0.0003040273648330153,False,False
+1424,2008-10-08 14:48:00,0,Balanced logistic,0.04717071762906827,False,False
+1425,2008-10-08 15:37:00,0,Balanced logistic,0.001065352113294243,False,False
+1426,2008-10-08 16:26:00,0,Balanced logistic,0.0018564911498055259,False,False
+1427,2008-10-08 17:14:00,0,Balanced logistic,0.00021874043654515442,False,False
+1428,2008-10-08 17:31:00,0,Balanced logistic,0.0010004954433539025,False,False
+1429,2008-10-08 17:41:00,0,Balanced logistic,3.337898336758457e-08,False,False
+1430,2008-10-08 18:22:00,0,Balanced logistic,0.000723287986667143,False,False
+1431,2008-10-08 20:27:00,0,Balanced logistic,0.5673154910392573,False,False
+1432,2008-10-08 21:19:00,0,Balanced logistic,0.000583325856531581,False,False
+1433,2008-10-08 21:45:00,0,Balanced logistic,0.002040512361410275,False,False
+1434,2008-10-08 22:08:00,0,Balanced logistic,1.616596026425488e-06,False,False
+1435,2008-10-08 23:13:00,0,Balanced logistic,0.007311920462865772,False,False
+1436,2008-10-08 23:50:00,0,Balanced logistic,0.0027272830814286087,False,False
+1437,2008-10-09 00:23:00,0,Balanced logistic,0.00014586316785191852,False,False
+1438,2008-10-09 04:34:00,1,Balanced logistic,0.31428491287929233,False,False
+1439,2008-10-09 06:06:00,0,Balanced logistic,0.00025108992529907057,False,False
+1440,2008-10-09 07:38:00,0,Balanced logistic,0.0134987120757257,False,False
+1441,2008-10-09 14:15:00,0,Balanced logistic,0.6572264240938612,False,False
+1442,2008-10-09 15:04:00,0,Balanced logistic,0.047790203060447387,False,False
+1443,2008-10-09 15:55:00,1,Balanced logistic,0.0006431832374821984,False,False
+1444,2008-10-09 15:56:00,0,Balanced logistic,0.04096923532123354,False,False
+1445,2008-10-10 10:05:00,0,Balanced logistic,0.002622382613936243,False,False
+1446,2008-10-10 10:46:00,0,Balanced logistic,1.0,True,False
+1447,2008-10-10 10:53:00,0,Balanced logistic,0.23447628779607185,False,False
+1448,2008-10-10 12:30:00,0,Balanced logistic,0.9027770141475657,False,False
+1449,2008-10-10 15:33:00,0,Balanced logistic,0.00021763440810946102,False,False
+1450,2008-10-10 15:50:00,0,Balanced logistic,0.013466819294009795,False,False
+1451,2008-10-10 20:02:00,0,Balanced logistic,0.202990143362805,False,False
+1452,2008-10-10 21:03:00,0,Balanced logistic,6.447444788974701e-05,False,False
+1453,2008-10-10 21:07:00,0,Balanced logistic,0.03132319899577331,False,False
+1454,2008-10-10 21:16:00,0,Balanced logistic,7.638666995181195e-07,False,False
+1455,2008-10-11 02:55:00,0,Balanced logistic,0.0005125546967576613,False,False
+1456,2008-10-11 06:56:00,0,Balanced logistic,1.0,True,False
+1457,2008-10-11 07:38:00,0,Balanced logistic,4.106130485364322e-05,False,False
+1458,2008-10-11 07:39:00,0,Balanced logistic,0.000632670235381938,False,False
+1459,2008-10-11 07:42:00,0,Balanced logistic,2.494681124068285e-05,False,False
+1460,2008-10-11 08:27:00,0,Balanced logistic,0.9999005558070154,True,False
+1461,2008-10-11 14:43:00,0,Balanced logistic,6.129324145134156e-06,False,False
+1462,2008-10-11 15:33:00,0,Balanced logistic,0.00037387854919708886,False,False
+1463,2008-10-11 16:25:00,0,Balanced logistic,0.02228586641689628,False,False
+1464,2008-10-11 23:16:00,0,Balanced logistic,0.2535290364830124,False,False
+1465,2008-10-11 23:58:00,0,Balanced logistic,0.052816073724324925,False,False
+1466,2008-10-12 00:57:00,0,Balanced logistic,0.0011080699021856755,False,False
+1467,2008-10-12 01:50:00,0,Balanced logistic,0.9999703827425438,True,False
+1468,2008-10-12 02:59:00,0,Balanced logistic,0.00247704993420716,False,False
+1469,2008-10-12 03:21:00,0,Balanced logistic,0.9297801352160111,False,False
+1470,2008-10-12 03:28:00,0,Balanced logistic,0.11457044614716974,False,False
+1471,2008-10-12 08:19:00,0,Balanced logistic,0.005691133008199632,False,False
+1472,2008-10-12 18:47:00,0,Balanced logistic,0.007338650406253553,False,False
+1473,2008-10-13 03:34:00,0,Balanced logistic,0.00034421979366843885,False,False
+1474,2008-10-13 03:53:00,0,Balanced logistic,0.5088418539769088,False,False
+1475,2008-10-13 11:27:00,0,Balanced logistic,0.016590331015923266,False,False
+1476,2008-10-13 12:18:00,0,Balanced logistic,0.005588854099567437,False,False
+1477,2008-10-13 14:06:00,0,Balanced logistic,0.000732328506710939,False,False
+1478,2008-10-13 14:29:00,0,Balanced logistic,0.0013797072969107533,False,False
+1479,2008-10-13 14:30:00,0,Balanced logistic,0.0025682214708427752,False,False
+1480,2008-10-13 14:55:00,0,Balanced logistic,0.001718463297696835,False,False
+1481,2008-10-13 15:42:00,0,Balanced logistic,0.000607766455615592,False,False
+1482,2008-10-13 15:42:00,0,Balanced logistic,0.0008615837964534467,False,False
+1483,2008-10-13 16:13:00,0,Balanced logistic,0.0003233023669372422,False,False
+1484,2008-10-13 19:17:00,0,Balanced logistic,0.05867291342365622,False,False
+1485,2008-10-13 19:36:00,0,Balanced logistic,0.08141086925294833,False,False
+1486,2008-10-13 19:40:00,0,Balanced logistic,0.46523171520376067,False,False
+1487,2008-10-13 20:10:00,0,Balanced logistic,0.0063255380687503235,False,False
+1488,2008-10-13 20:30:00,0,Balanced logistic,0.00047201495763873945,False,False
+1489,2008-10-13 20:53:00,0,Balanced logistic,7.487036440851189e-05,False,False
+1490,2008-10-13 21:20:00,0,Balanced logistic,0.05599649281291277,False,False
+1491,2008-10-13 21:47:00,0,Balanced logistic,0.00010579546527754755,False,False
+1492,2008-10-13 21:57:00,0,Balanced logistic,0.00018185193504998467,False,False
+1493,2008-10-13 22:48:00,0,Balanced logistic,0.028120045608702838,False,False
+1494,2008-10-13 22:54:00,0,Balanced logistic,0.0034118966631276246,False,False
+1495,2008-10-14 00:35:00,0,Balanced logistic,0.004159362759140796,False,False
+1496,2008-10-14 03:21:00,0,Balanced logistic,0.18010455948554557,False,False
+1497,2008-10-14 03:28:00,0,Balanced logistic,0.046602562374487,False,False
+1498,2008-10-14 03:35:00,0,Balanced logistic,0.9126118223025854,False,False
+1499,2008-10-14 13:13:00,0,Balanced logistic,0.39405646792143006,False,False
+1500,2008-10-14 13:16:00,0,Balanced logistic,0.7412109779675302,False,False
+1501,2008-10-14 14:07:00,0,Balanced logistic,0.00884755309008116,False,False
+1502,2008-10-14 14:15:00,0,Balanced logistic,0.0005261495157862573,False,False
+1503,2008-10-14 14:43:00,0,Balanced logistic,0.9475799382647254,False,False
+1504,2008-10-14 17:36:00,0,Balanced logistic,0.0656815459413328,False,False
+1505,2008-10-14 19:15:00,0,Balanced logistic,0.2603411376519209,False,False
+1506,2008-10-14 20:01:00,0,Balanced logistic,0.3777651151890342,False,False
+1507,2008-10-14 20:30:00,0,Balanced logistic,0.1486801251934,False,False
+1508,2008-10-14 20:48:00,0,Balanced logistic,0.005867757560202961,False,False
+1509,2008-10-14 21:36:00,0,Balanced logistic,0.15555931667360354,False,False
+1510,2008-10-14 23:07:00,0,Balanced logistic,0.000815660254975563,False,False
+1511,2008-10-15 00:03:00,0,Balanced logistic,0.4468519972326662,False,False
+1512,2008-10-15 00:27:00,0,Balanced logistic,0.00928201217834938,False,False
+1513,2008-10-15 00:47:00,0,Balanced logistic,0.3341000290107082,False,False
+1514,2008-10-15 01:52:00,0,Balanced logistic,0.32653345577130977,False,False
+1515,2008-10-15 01:52:00,0,Balanced logistic,0.00902421886359323,False,False
+1516,2008-10-15 01:52:00,0,Balanced logistic,0.00928432514044679,False,False
+1517,2008-10-15 02:40:00,0,Balanced logistic,0.013804515656273247,False,False
+1518,2008-10-15 02:40:00,0,Balanced logistic,5.866464125420781e-05,False,False
+1519,2008-10-15 02:42:00,1,Balanced logistic,0.6748846910929692,False,False
+1520,2008-10-15 03:24:00,0,Balanced logistic,0.002009835808158293,False,False
+1521,2008-10-15 04:08:00,0,Balanced logistic,0.91519959069882,False,False
+1522,2008-10-15 05:13:00,0,Balanced logistic,0.021225738995836973,False,False
+1523,2008-10-15 05:16:00,0,Balanced logistic,0.10341819497914254,False,False
+1524,2008-10-15 06:49:00,0,Balanced logistic,0.00019735081864410265,False,False
+1525,2008-10-15 07:36:00,0,Balanced logistic,0.003264050618931429,False,False
+1526,2008-10-15 07:55:00,0,Balanced logistic,0.013401527593191723,False,False
+1527,2008-10-15 08:21:00,0,Balanced logistic,0.21205747039276182,False,False
+1528,2008-10-15 09:11:00,0,Balanced logistic,0.1369724683049801,False,False
+1529,2008-10-15 10:00:00,0,Balanced logistic,1.7578257900539627e-06,False,False
+1530,2008-10-15 12:53:00,0,Balanced logistic,0.7335300748181117,False,False
+1531,2008-10-15 13:14:00,0,Balanced logistic,0.009847605844437467,False,False
+1532,2008-10-15 13:16:00,0,Balanced logistic,0.8528351237535459,False,False
+1533,2008-10-15 14:08:00,0,Balanced logistic,0.0683561215757371,False,False
+1534,2008-10-15 15:11:00,0,Balanced logistic,0.05686702108093977,False,False
+1535,2008-10-15 16:24:00,0,Balanced logistic,0.003965002292681726,False,False
+1536,2008-10-15 17:19:00,0,Balanced logistic,0.16749842235942736,False,False
+1537,2008-10-15 18:16:00,0,Balanced logistic,0.0002585173832955087,False,False
+1538,2008-10-15 19:15:00,0,Balanced logistic,0.00014911409634203228,False,False
+1539,2008-10-15 19:24:00,0,Balanced logistic,0.0026024570842589656,False,False
+1540,2008-10-15 21:44:00,0,Balanced logistic,1.0901073543862768e-05,False,False
+1541,2008-10-15 22:45:00,0,Balanced logistic,0.002922952287530461,False,False
+1542,2008-10-15 22:54:00,0,Balanced logistic,0.8385665649813447,False,False
+1543,2008-10-15 23:00:00,0,Balanced logistic,0.002175629187704304,False,False
+1544,2008-10-15 23:45:00,0,Balanced logistic,0.018520917199597035,False,False
+1545,2008-10-16 02:16:00,0,Balanced logistic,0.048541870071055794,False,False
+1546,2008-10-16 02:16:00,0,Balanced logistic,0.0015917195501031118,False,False
+1547,2008-10-16 02:17:00,0,Balanced logistic,0.4064150334930427,False,False
+1548,2008-10-16 02:22:00,0,Balanced logistic,0.018241056899965153,False,False
+1549,2008-10-16 02:55:00,0,Balanced logistic,0.040756519777752666,False,False
+1550,2008-10-16 03:56:00,0,Balanced logistic,0.08960553834413511,False,False
+1551,2008-10-16 04:02:00,0,Balanced logistic,0.018992468345301917,False,False
+1552,2008-10-16 04:02:00,0,Balanced logistic,0.0013157447654843868,False,False
+1553,2008-10-16 04:04:00,0,Balanced logistic,0.0728652078246706,False,False
+1554,2008-10-16 04:47:00,0,Balanced logistic,0.12848893909195613,False,False
+1555,2008-10-16 04:50:00,0,Balanced logistic,0.8936328360810668,False,False
+1556,2008-10-16 04:54:00,0,Balanced logistic,0.13190214544947246,False,False
+1557,2008-10-16 05:08:00,0,Balanced logistic,0.32653797098157306,False,False
+1558,2008-10-16 05:13:00,0,Balanced logistic,0.0035852406737590012,False,False
+1559,2008-10-16 05:44:00,0,Balanced logistic,0.1734469377888427,False,False
+1560,2008-10-16 05:58:00,0,Balanced logistic,0.02771297408449297,False,False
+1561,2008-10-16 15:02:00,0,Balanced logistic,3.323510357602994e-05,False,False
+1562,2008-10-16 15:13:00,0,Balanced logistic,0.32712357930394376,False,False
+1563,2008-10-16 20:49:00,0,Balanced logistic,0.41505677124850926,False,False
+1564,2008-10-17 05:26:00,0,Balanced logistic,0.0036978195120093535,False,False
+1565,2008-10-17 06:01:00,0,Balanced logistic,0.0484152954747863,False,False
+1566,2008-10-17 06:07:00,0,Balanced logistic,0.00037522733804666857,False,False
+1208,2008-10-01 00:20:00,0,Balanced Extra Trees,0.2928510788222861,True,True
+1209,2008-10-01 01:11:00,0,Balanced Extra Trees,0.3210999609420599,True,True
+1210,2008-10-01 02:53:00,0,Balanced Extra Trees,0.23773586311486067,False,True
+1211,2008-10-01 05:56:00,1,Balanced Extra Trees,0.1473900534041166,False,True
+1212,2008-10-01 07:19:00,0,Balanced Extra Trees,0.17536950798414086,False,True
+1213,2008-10-01 07:28:00,0,Balanced Extra Trees,0.13126137501420393,False,True
+1214,2008-10-01 08:15:00,0,Balanced Extra Trees,0.2022973227417558,False,True
+1215,2008-10-01 09:15:00,0,Balanced Extra Trees,0.14091788508735142,False,True
+1216,2008-10-01 09:16:00,0,Balanced Extra Trees,0.1572743398660512,False,True
+1217,2008-10-01 14:22:00,0,Balanced Extra Trees,0.24889297093183005,False,True
+1218,2008-10-01 15:16:00,0,Balanced Extra Trees,0.228666828283235,False,True
+1219,2008-10-01 16:43:00,0,Balanced Extra Trees,0.32470948312595993,True,True
+1220,2008-10-01 19:57:00,0,Balanced Extra Trees,0.22410931598945377,False,True
+1221,2008-10-01 21:15:00,0,Balanced Extra Trees,0.2613018787681666,False,True
+1222,2008-10-01 21:50:00,0,Balanced Extra Trees,0.22775621987133765,False,True
+1223,2008-10-01 22:47:00,0,Balanced Extra Trees,0.19118188794849345,False,True
+1224,2008-10-01 23:34:00,0,Balanced Extra Trees,0.20406151544526252,False,True
+1225,2008-10-02 00:21:00,0,Balanced Extra Trees,0.35507034434084594,True,True
+1226,2008-10-02 00:22:00,0,Balanced Extra Trees,0.21936992361669824,False,True
+1227,2008-10-02 03:17:00,1,Balanced Extra Trees,0.2706031661458879,False,True
+1228,2008-10-02 03:27:00,0,Balanced Extra Trees,0.18638819334759138,False,True
+1229,2008-10-02 04:11:00,0,Balanced Extra Trees,0.1975156183167151,False,True
+1230,2008-10-02 04:23:00,0,Balanced Extra Trees,0.15701458892809209,False,True
+1231,2008-10-02 04:24:00,0,Balanced Extra Trees,0.24434561780007177,False,True
+1232,2008-10-02 06:49:00,0,Balanced Extra Trees,0.27355717648272265,False,True
+1233,2008-10-02 07:35:00,0,Balanced Extra Trees,0.2275200603865474,False,True
+1234,2008-10-02 07:58:00,0,Balanced Extra Trees,0.13331661234926298,False,True
+1235,2008-10-02 08:24:00,0,Balanced Extra Trees,0.3439853357166526,True,True
+1236,2008-10-02 08:52:00,0,Balanced Extra Trees,0.1514699560905308,False,True
+1237,2008-10-02 08:57:00,0,Balanced Extra Trees,0.18162280400932265,False,True
+1238,2008-10-02 09:10:00,1,Balanced Extra Trees,0.2506355238499663,False,True
+1239,2008-10-02 09:42:00,0,Balanced Extra Trees,0.23448642615789306,False,True
+1240,2008-10-02 10:03:00,0,Balanced Extra Trees,0.20480321500894885,False,True
+1241,2008-10-02 14:07:00,1,Balanced Extra Trees,0.24442577544029978,False,True
+1242,2008-10-02 14:10:00,1,Balanced Extra Trees,0.21472700907262326,False,True
+1243,2008-10-02 14:54:00,0,Balanced Extra Trees,0.24265650677406342,False,True
+1244,2008-10-02 15:10:00,0,Balanced Extra Trees,0.2214135848028058,False,True
+1245,2008-10-02 15:44:00,0,Balanced Extra Trees,0.26299117394314864,False,True
+1246,2008-10-02 15:58:00,0,Balanced Extra Trees,0.23758477717858478,False,True
+1247,2008-10-02 16:32:00,0,Balanced Extra Trees,0.26529956244038594,False,True
+1248,2008-10-02 16:58:00,0,Balanced Extra Trees,0.24355700464910834,False,True
+1249,2008-10-02 17:00:00,0,Balanced Extra Trees,0.36694695757714235,True,True
+1250,2008-10-02 17:19:00,0,Balanced Extra Trees,0.21816324198327475,False,True
+1251,2008-10-02 19:21:00,0,Balanced Extra Trees,0.26455584982943753,False,True
+1252,2008-10-02 19:25:00,0,Balanced Extra Trees,0.2716052134604688,False,True
+1253,2008-10-02 20:54:00,0,Balanced Extra Trees,0.2477980973334131,False,True
+1254,2008-10-02 21:32:00,1,Balanced Extra Trees,0.29469417041655527,True,True
+1255,2008-10-02 21:33:00,0,Balanced Extra Trees,0.2337939672406476,False,True
+1256,2008-10-02 22:23:00,0,Balanced Extra Trees,0.3025091131728345,True,True
+1257,2008-10-02 22:33:00,0,Balanced Extra Trees,0.2330019898445997,False,True
+1258,2008-10-02 23:32:00,0,Balanced Extra Trees,0.20251345153614494,False,True
+1259,2008-10-02 23:32:00,0,Balanced Extra Trees,0.24528934764247537,False,True
+1260,2008-10-03 00:24:00,0,Balanced Extra Trees,0.25864307919722707,False,True
+1261,2008-10-03 00:55:00,0,Balanced Extra Trees,0.292009558364859,True,True
+1262,2008-10-03 02:41:00,0,Balanced Extra Trees,0.1656301328070604,False,True
+1263,2008-10-03 03:52:00,0,Balanced Extra Trees,0.2687372091512131,False,True
+1264,2008-10-03 03:56:00,0,Balanced Extra Trees,0.19114587563422758,False,True
+1265,2008-10-03 04:49:00,0,Balanced Extra Trees,0.23160787790778628,False,True
+1266,2008-10-03 05:01:00,0,Balanced Extra Trees,0.2081564732673253,False,True
+1267,2008-10-03 05:45:00,0,Balanced Extra Trees,0.2078205172221406,False,True
+1268,2008-10-03 06:15:00,0,Balanced Extra Trees,0.20767067444947068,False,True
+1269,2008-10-03 08:35:00,0,Balanced Extra Trees,0.17423744550028364,False,True
+1270,2008-10-03 09:30:00,0,Balanced Extra Trees,0.20527177877859654,False,True
+1271,2008-10-03 11:40:00,0,Balanced Extra Trees,0.2279107578201545,False,True
+1272,2008-10-03 12:31:00,0,Balanced Extra Trees,0.21125622322484797,False,True
+1273,2008-10-03 18:45:00,0,Balanced Extra Trees,0.17138209467510124,False,True
+1274,2008-10-03 19:23:00,0,Balanced Extra Trees,0.1857733500025444,False,True
+1275,2008-10-03 19:23:00,0,Balanced Extra Trees,0.2394732686537085,False,True
+1276,2008-10-03 20:11:00,0,Balanced Extra Trees,0.20300325628512988,False,True
+1277,2008-10-03 20:26:00,0,Balanced Extra Trees,0.16791547435137597,False,True
+1278,2008-10-03 20:35:00,0,Balanced Extra Trees,0.18851186471477757,False,True
+1279,2008-10-03 20:46:00,0,Balanced Extra Trees,0.164494796239265,False,True
+1280,2008-10-03 21:15:00,0,Balanced Extra Trees,0.21746943721154238,False,True
+1281,2008-10-03 21:52:00,0,Balanced Extra Trees,0.22313361202695725,False,True
+1282,2008-10-03 22:08:00,0,Balanced Extra Trees,0.19329279625149895,False,True
+1283,2008-10-03 22:53:00,0,Balanced Extra Trees,0.2158548891353615,False,True
+1284,2008-10-03 23:46:00,0,Balanced Extra Trees,0.20183629849676013,False,True
+1285,2008-10-04 00:58:00,0,Balanced Extra Trees,0.21831850701218924,False,True
+1286,2008-10-04 01:49:00,0,Balanced Extra Trees,0.17836736804900621,False,True
+1287,2008-10-04 02:36:00,0,Balanced Extra Trees,0.21739084734307748,False,True
+1288,2008-10-04 03:53:00,0,Balanced Extra Trees,0.13015589128654548,False,True
+1289,2008-10-04 04:12:00,0,Balanced Extra Trees,0.19853495453863565,False,True
+1290,2008-10-04 04:45:00,0,Balanced Extra Trees,0.16932385413147197,False,True
+1291,2008-10-04 09:29:00,0,Balanced Extra Trees,0.18434106622559324,False,True
+1292,2008-10-04 15:16:00,0,Balanced Extra Trees,0.28224864089906326,True,True
+1293,2008-10-04 16:58:00,0,Balanced Extra Trees,0.22888282643984642,False,True
+1294,2008-10-04 18:15:00,0,Balanced Extra Trees,0.18962767405065298,False,True
+1295,2008-10-04 18:25:00,0,Balanced Extra Trees,0.2600519099670155,False,True
+1296,2008-10-04 18:59:00,0,Balanced Extra Trees,0.19967319535522848,False,True
+1297,2008-10-04 19:12:00,0,Balanced Extra Trees,0.16795784820588427,False,True
+1298,2008-10-04 19:47:00,0,Balanced Extra Trees,0.25232154270457285,False,True
+1299,2008-10-04 19:54:00,0,Balanced Extra Trees,0.21339740457412792,False,True
+1300,2008-10-04 20:39:00,0,Balanced Extra Trees,0.23213206902247024,False,True
+1301,2008-10-04 22:06:00,0,Balanced Extra Trees,0.15001277812635685,False,True
+1302,2008-10-04 23:18:00,1,Balanced Extra Trees,0.1858288678814813,False,True
+1303,2008-10-05 00:33:00,1,Balanced Extra Trees,0.16854429110389313,False,True
+1304,2008-10-05 00:33:00,0,Balanced Extra Trees,0.190103737871654,False,True
+1305,2008-10-05 01:35:00,0,Balanced Extra Trees,0.1552291643135966,False,True
+1306,2008-10-05 04:01:00,0,Balanced Extra Trees,0.16447010023350395,False,True
+1307,2008-10-05 04:20:00,0,Balanced Extra Trees,0.23909560157915952,False,True
+1308,2008-10-05 04:48:00,0,Balanced Extra Trees,0.14501687633157095,False,True
+1309,2008-10-05 05:31:00,0,Balanced Extra Trees,0.2172899639410234,False,True
+1310,2008-10-05 05:53:00,0,Balanced Extra Trees,0.1966125672318964,False,True
+1311,2008-10-05 06:15:00,0,Balanced Extra Trees,0.24797754421067522,False,True
+1312,2008-10-05 08:02:00,0,Balanced Extra Trees,0.18487265935620278,False,True
+1313,2008-10-05 08:40:00,0,Balanced Extra Trees,0.1945271109675866,False,True
+1314,2008-10-05 09:04:00,0,Balanced Extra Trees,0.22524521160023017,False,True
+1315,2008-10-05 09:47:00,0,Balanced Extra Trees,0.13798190985169786,False,True
+1316,2008-10-05 10:00:00,0,Balanced Extra Trees,0.16091136871636047,False,True
+1317,2008-10-05 10:43:00,0,Balanced Extra Trees,0.20591020568655993,False,True
+1318,2008-10-05 11:05:00,0,Balanced Extra Trees,0.1706970163346561,False,True
+1319,2008-10-05 11:30:00,0,Balanced Extra Trees,0.2567902680811694,False,True
+1320,2008-10-05 12:03:00,0,Balanced Extra Trees,0.2149593833384157,False,True
+1321,2008-10-05 12:17:00,0,Balanced Extra Trees,0.3417536739413174,True,True
+1322,2008-10-05 13:49:00,0,Balanced Extra Trees,0.14499534579186227,False,True
+1323,2008-10-05 14:34:00,0,Balanced Extra Trees,0.19320187738657335,False,True
+1324,2008-10-05 15:30:00,1,Balanced Extra Trees,0.21790693222580737,False,True
+1325,2008-10-05 15:35:00,1,Balanced Extra Trees,0.23504630104314894,False,True
+1326,2008-10-05 16:15:00,0,Balanced Extra Trees,0.3713390646450786,True,True
+1327,2008-10-05 16:37:00,1,Balanced Extra Trees,0.2432918548479375,False,True
+1328,2008-10-05 16:49:00,1,Balanced Extra Trees,0.21386386649747677,False,True
+1329,2008-10-05 18:46:00,1,Balanced Extra Trees,0.1367161711110124,False,True
+1330,2008-10-05 18:59:00,0,Balanced Extra Trees,0.19051776703713807,False,True
+1331,2008-10-05 19:45:00,0,Balanced Extra Trees,0.22717863922614442,False,True
+1332,2008-10-05 20:12:00,0,Balanced Extra Trees,0.20232926785294825,False,True
+1333,2008-10-05 20:30:00,0,Balanced Extra Trees,0.17591226552501907,False,True
+1334,2008-10-05 22:13:00,0,Balanced Extra Trees,0.25220394146344743,False,True
+1335,2008-10-06 00:41:00,0,Balanced Extra Trees,0.14197029410274611,False,True
+1336,2008-10-06 01:25:00,0,Balanced Extra Trees,0.18610909720625407,False,True
+1337,2008-10-06 01:27:00,0,Balanced Extra Trees,0.16447477305132926,False,True
+1338,2008-10-06 01:30:00,0,Balanced Extra Trees,0.20443409225734685,False,True
+1339,2008-10-06 02:44:00,0,Balanced Extra Trees,0.23923897009072992,False,True
+1340,2008-10-06 02:49:00,0,Balanced Extra Trees,0.2049121946189512,False,True
+1341,2008-10-06 03:31:00,0,Balanced Extra Trees,0.20352356058538562,False,True
+1342,2008-10-06 03:50:00,1,Balanced Extra Trees,0.16257175856263106,False,True
+1343,2008-10-06 03:57:00,1,Balanced Extra Trees,0.22475347091795353,False,True
+1344,2008-10-06 04:26:00,0,Balanced Extra Trees,0.22739844537083095,False,True
+1345,2008-10-06 05:21:00,0,Balanced Extra Trees,0.1825897944920758,False,True
+1346,2008-10-06 05:24:00,0,Balanced Extra Trees,0.22126323861321387,False,True
+1347,2008-10-06 06:11:00,0,Balanced Extra Trees,0.19053333908361236,False,True
+1348,2008-10-06 06:26:00,0,Balanced Extra Trees,0.12701848539605942,False,True
+1349,2008-10-06 06:49:00,0,Balanced Extra Trees,0.13852883015593678,False,True
+1350,2008-10-06 07:12:00,0,Balanced Extra Trees,0.1611309558248537,False,True
+1351,2008-10-06 07:17:00,0,Balanced Extra Trees,0.20515084779112067,False,True
+1352,2008-10-06 07:35:00,0,Balanced Extra Trees,0.20983244996015893,False,True
+1353,2008-10-06 07:38:00,0,Balanced Extra Trees,0.2542820815945512,False,True
+1354,2008-10-06 08:24:00,0,Balanced Extra Trees,0.22760261169125268,False,True
+1355,2008-10-06 08:57:00,0,Balanced Extra Trees,0.1269923371128046,False,True
+1356,2008-10-06 09:11:00,0,Balanced Extra Trees,0.22840889267617087,False,True
+1357,2008-10-06 09:57:00,0,Balanced Extra Trees,0.22241772195374718,False,True
+1358,2008-10-06 10:07:00,0,Balanced Extra Trees,0.2113637324328698,False,True
+1359,2008-10-06 11:51:00,0,Balanced Extra Trees,0.2177734327421335,False,True
+1360,2008-10-06 12:39:00,0,Balanced Extra Trees,0.21935910816029694,False,True
+1361,2008-10-06 12:42:00,0,Balanced Extra Trees,0.23893790311475877,False,True
+1362,2008-10-06 13:08:00,0,Balanced Extra Trees,0.14580657510173936,False,True
+1363,2008-10-06 13:38:00,1,Balanced Extra Trees,0.2582232897120631,False,True
+1364,2008-10-06 13:55:00,1,Balanced Extra Trees,0.20634841857517514,False,True
+1365,2008-10-06 15:00:00,1,Balanced Extra Trees,0.27641424735375963,False,True
+1366,2008-10-06 15:01:00,0,Balanced Extra Trees,0.1561345169382131,False,True
+1367,2008-10-06 15:52:00,0,Balanced Extra Trees,0.18548424600210464,False,True
+1368,2008-10-06 16:42:00,0,Balanced Extra Trees,0.22492509616408923,False,True
+1369,2008-10-06 16:50:00,0,Balanced Extra Trees,0.21072249888323666,False,True
+1370,2008-10-06 17:26:00,0,Balanced Extra Trees,0.1478265634542232,False,True
+1371,2008-10-06 17:26:00,0,Balanced Extra Trees,0.18582860562007072,False,True
+1372,2008-10-06 17:35:00,0,Balanced Extra Trees,0.2109170941756728,False,True
+1373,2008-10-06 18:54:00,0,Balanced Extra Trees,0.21228983138650326,False,True
+1374,2008-10-06 18:55:00,0,Balanced Extra Trees,0.21585907045505143,False,True
+1375,2008-10-06 19:42:00,0,Balanced Extra Trees,0.1673427419753602,False,True
+1376,2008-10-06 20:02:00,0,Balanced Extra Trees,0.18355790872844627,False,True
+1377,2008-10-06 20:36:00,0,Balanced Extra Trees,0.18814275104137457,False,True
+1378,2008-10-06 20:47:00,0,Balanced Extra Trees,0.2662168938772683,False,True
+1379,2008-10-06 21:46:00,0,Balanced Extra Trees,0.23861316260975443,False,True
+1380,2008-10-06 21:48:00,0,Balanced Extra Trees,0.15090596479551893,False,True
+1381,2008-10-06 22:37:00,0,Balanced Extra Trees,0.2538315842076515,False,True
+1382,2008-10-06 23:03:00,0,Balanced Extra Trees,0.1618376798158857,False,True
+1383,2008-10-07 01:46:00,0,Balanced Extra Trees,0.2091243841617124,False,True
+1384,2008-10-07 03:29:00,0,Balanced Extra Trees,0.14369110822670034,False,True
+1385,2008-10-07 03:39:00,0,Balanced Extra Trees,0.24462438241501308,False,True
+1386,2008-10-07 07:32:00,0,Balanced Extra Trees,0.23180583092562818,False,True
+1387,2008-10-07 07:41:00,0,Balanced Extra Trees,0.19713730223581055,False,True
+1388,2008-10-07 08:25:00,0,Balanced Extra Trees,0.24121961075086693,False,True
+1389,2008-10-07 08:26:00,0,Balanced Extra Trees,0.203700414627331,False,True
+1390,2008-10-07 09:11:00,0,Balanced Extra Trees,0.20167167023056168,False,True
+1391,2008-10-07 09:20:00,0,Balanced Extra Trees,0.20956304653717425,False,True
+1392,2008-10-07 09:59:00,0,Balanced Extra Trees,0.16778321616726785,False,True
+1393,2008-10-07 10:04:00,0,Balanced Extra Trees,0.22773256038805778,False,True
+1394,2008-10-07 10:10:00,0,Balanced Extra Trees,0.20896457865290552,False,True
+1395,2008-10-07 10:51:00,0,Balanced Extra Trees,0.20246482125137202,False,True
+1396,2008-10-07 11:15:00,0,Balanced Extra Trees,0.21719538543557448,False,True
+1397,2008-10-07 11:16:00,0,Balanced Extra Trees,0.29032494603946546,True,True
+1398,2008-10-07 11:36:00,0,Balanced Extra Trees,0.23951164987700968,False,True
+1399,2008-10-07 12:40:00,0,Balanced Extra Trees,0.2211106807584249,False,True
+1400,2008-10-07 13:10:00,1,Balanced Extra Trees,0.20012859547549822,False,True
+1401,2008-10-07 13:48:00,0,Balanced Extra Trees,0.2705931390521135,False,True
+1402,2008-10-07 14:35:00,0,Balanced Extra Trees,0.2244056578818081,False,True
+1403,2008-10-07 16:32:00,0,Balanced Extra Trees,0.23738802775658963,False,True
+1404,2008-10-07 17:06:00,0,Balanced Extra Trees,0.19690231251699922,False,True
+1405,2008-10-07 17:28:00,0,Balanced Extra Trees,0.21283702942725957,False,True
+1406,2008-10-07 18:39:00,0,Balanced Extra Trees,0.2060241965535634,False,True
+1407,2008-10-07 19:24:00,0,Balanced Extra Trees,0.22399676299331261,False,True
+1408,2008-10-07 20:19:00,0,Balanced Extra Trees,0.2047262344505251,False,True
+1409,2008-10-07 20:39:00,0,Balanced Extra Trees,0.1640127723628515,False,True
+1410,2008-10-07 20:48:00,0,Balanced Extra Trees,0.28970133149287425,True,True
+1411,2008-10-08 04:47:00,0,Balanced Extra Trees,0.20761619015127422,False,True
+1412,2008-10-08 05:35:00,0,Balanced Extra Trees,0.17989630122218606,False,True
+1413,2008-10-08 05:38:00,0,Balanced Extra Trees,0.19688794000322343,False,True
+1414,2008-10-08 06:25:00,0,Balanced Extra Trees,0.18599190600563847,False,True
+1415,2008-10-08 07:10:00,0,Balanced Extra Trees,0.1675765733151568,False,True
+1416,2008-10-08 07:13:00,0,Balanced Extra Trees,0.15234656439737349,False,True
+1417,2008-10-08 07:16:00,0,Balanced Extra Trees,0.1757327183937561,False,True
+1418,2008-10-08 09:01:00,0,Balanced Extra Trees,0.2178947317978562,False,True
+1419,2008-10-08 09:06:00,0,Balanced Extra Trees,0.19182242523492984,False,True
+1420,2008-10-08 10:37:00,0,Balanced Extra Trees,0.1673534163740183,False,True
+1421,2008-10-08 12:11:00,0,Balanced Extra Trees,0.17298104050416793,False,True
+1422,2008-10-08 13:35:00,0,Balanced Extra Trees,0.21944416037864026,False,True
+1423,2008-10-08 13:38:00,0,Balanced Extra Trees,0.18994722315110638,False,True
+1424,2008-10-08 14:48:00,0,Balanced Extra Trees,0.14449318567877845,False,True
+1425,2008-10-08 15:37:00,0,Balanced Extra Trees,0.18151488782573375,False,True
+1426,2008-10-08 16:26:00,0,Balanced Extra Trees,0.13423476819227412,False,True
+1427,2008-10-08 17:14:00,0,Balanced Extra Trees,0.21606295512093374,False,True
+1428,2008-10-08 17:31:00,0,Balanced Extra Trees,0.1694313047505598,False,True
+1429,2008-10-08 17:41:00,0,Balanced Extra Trees,0.23668659030451816,False,True
+1430,2008-10-08 18:22:00,0,Balanced Extra Trees,0.16438458860311306,False,True
+1431,2008-10-08 20:27:00,0,Balanced Extra Trees,0.21226794640494562,False,True
+1432,2008-10-08 21:19:00,0,Balanced Extra Trees,0.15821765182613043,False,True
+1433,2008-10-08 21:45:00,0,Balanced Extra Trees,0.19519013225496734,False,True
+1434,2008-10-08 22:08:00,0,Balanced Extra Trees,0.1540145695952668,False,True
+1435,2008-10-08 23:13:00,0,Balanced Extra Trees,0.24753767793629905,False,True
+1436,2008-10-08 23:50:00,0,Balanced Extra Trees,0.17094062885481487,False,True
+1437,2008-10-09 00:23:00,0,Balanced Extra Trees,0.1531541999284715,False,True
+1438,2008-10-09 04:34:00,1,Balanced Extra Trees,0.2220748574810835,False,True
+1439,2008-10-09 06:06:00,0,Balanced Extra Trees,0.1628927929017618,False,True
+1440,2008-10-09 07:38:00,0,Balanced Extra Trees,0.20304200274606232,False,True
+1441,2008-10-09 14:15:00,0,Balanced Extra Trees,0.18386192590832454,False,True
+1442,2008-10-09 15:04:00,0,Balanced Extra Trees,0.16364311099438278,False,True
+1443,2008-10-09 15:55:00,1,Balanced Extra Trees,0.21400483513398239,False,True
+1444,2008-10-09 15:56:00,0,Balanced Extra Trees,0.17019212777304116,False,True
+1445,2008-10-10 10:05:00,0,Balanced Extra Trees,0.18697780714807105,False,True
+1446,2008-10-10 10:46:00,0,Balanced Extra Trees,0.21454125907165092,False,True
+1447,2008-10-10 10:53:00,0,Balanced Extra Trees,0.17534945255492895,False,True
+1448,2008-10-10 12:30:00,0,Balanced Extra Trees,0.17533695956017736,False,True
+1449,2008-10-10 15:33:00,0,Balanced Extra Trees,0.15147089879292652,False,True
+1450,2008-10-10 15:50:00,0,Balanced Extra Trees,0.23808113696192962,False,True
+1451,2008-10-10 20:02:00,0,Balanced Extra Trees,0.17500628725286535,False,True
+1452,2008-10-10 21:03:00,0,Balanced Extra Trees,0.23638923731431977,False,True
+1453,2008-10-10 21:07:00,0,Balanced Extra Trees,0.19133525878874016,False,True
+1454,2008-10-10 21:16:00,0,Balanced Extra Trees,0.11224273035394004,False,True
+1455,2008-10-11 02:55:00,0,Balanced Extra Trees,0.14973593456692727,False,True
+1456,2008-10-11 06:56:00,0,Balanced Extra Trees,0.22989538915921756,False,True
+1457,2008-10-11 07:38:00,0,Balanced Extra Trees,0.1422062393700697,False,True
+1458,2008-10-11 07:39:00,0,Balanced Extra Trees,0.27693225955752204,True,True
+1459,2008-10-11 07:42:00,0,Balanced Extra Trees,0.23459451306786303,False,True
+1460,2008-10-11 08:27:00,0,Balanced Extra Trees,0.231415473917642,False,True
+1461,2008-10-11 14:43:00,0,Balanced Extra Trees,0.2505430569359272,False,True
+1462,2008-10-11 15:33:00,0,Balanced Extra Trees,0.16215809730028263,False,True
+1463,2008-10-11 16:25:00,0,Balanced Extra Trees,0.1421505081099616,False,True
+1464,2008-10-11 23:16:00,0,Balanced Extra Trees,0.1822420949950145,False,True
+1465,2008-10-11 23:58:00,0,Balanced Extra Trees,0.15539389627940517,False,True
+1466,2008-10-12 00:57:00,0,Balanced Extra Trees,0.14319592201273057,False,True
+1467,2008-10-12 01:50:00,0,Balanced Extra Trees,0.21813204774850828,False,True
+1468,2008-10-12 02:59:00,0,Balanced Extra Trees,0.14701404900297446,False,True
+1469,2008-10-12 03:21:00,0,Balanced Extra Trees,0.2549132755502761,False,True
+1470,2008-10-12 03:28:00,0,Balanced Extra Trees,0.20682736527821735,False,True
+1471,2008-10-12 08:19:00,0,Balanced Extra Trees,0.16590117131873444,False,True
+1472,2008-10-12 18:47:00,0,Balanced Extra Trees,0.19854967868740522,False,True
+1473,2008-10-13 03:34:00,0,Balanced Extra Trees,0.17834666016680803,False,True
+1474,2008-10-13 03:53:00,0,Balanced Extra Trees,0.2178578871728191,False,True
+1475,2008-10-13 11:27:00,0,Balanced Extra Trees,0.16909737630332464,False,True
+1476,2008-10-13 12:18:00,0,Balanced Extra Trees,0.2581146594837866,False,True
+1477,2008-10-13 14:06:00,0,Balanced Extra Trees,0.19424308538342622,False,True
+1478,2008-10-13 14:29:00,0,Balanced Extra Trees,0.21959914557794988,False,True
+1479,2008-10-13 14:30:00,0,Balanced Extra Trees,0.21602409840767223,False,True
+1480,2008-10-13 14:55:00,0,Balanced Extra Trees,0.20140748035964226,False,True
+1481,2008-10-13 15:42:00,0,Balanced Extra Trees,0.19385494313852408,False,True
+1482,2008-10-13 15:42:00,0,Balanced Extra Trees,0.19052625298556,False,True
+1483,2008-10-13 16:13:00,0,Balanced Extra Trees,0.2044019589509419,False,True
+1484,2008-10-13 19:17:00,0,Balanced Extra Trees,0.1873347822365644,False,True
+1485,2008-10-13 19:36:00,0,Balanced Extra Trees,0.2721878466110237,False,True
+1486,2008-10-13 19:40:00,0,Balanced Extra Trees,0.1898456014158323,False,True
+1487,2008-10-13 20:10:00,0,Balanced Extra Trees,0.19473427010088304,False,True
+1488,2008-10-13 20:30:00,0,Balanced Extra Trees,0.20797791337847454,False,True
+1489,2008-10-13 20:53:00,0,Balanced Extra Trees,0.1872935339752294,False,True
+1490,2008-10-13 21:20:00,0,Balanced Extra Trees,0.20240736907219065,False,True
+1491,2008-10-13 21:47:00,0,Balanced Extra Trees,0.16249812720624401,False,True
+1492,2008-10-13 21:57:00,0,Balanced Extra Trees,0.20308813406681858,False,True
+1493,2008-10-13 22:48:00,0,Balanced Extra Trees,0.13720509564439792,False,True
+1494,2008-10-13 22:54:00,0,Balanced Extra Trees,0.2102321697644514,False,True
+1495,2008-10-14 00:35:00,0,Balanced Extra Trees,0.16375857377829658,False,True
+1496,2008-10-14 03:21:00,0,Balanced Extra Trees,0.19129262465898408,False,True
+1497,2008-10-14 03:28:00,0,Balanced Extra Trees,0.21903641746086588,False,True
+1498,2008-10-14 03:35:00,0,Balanced Extra Trees,0.24097670770933496,False,True
+1499,2008-10-14 13:13:00,0,Balanced Extra Trees,0.2518840672595316,False,True
+1500,2008-10-14 13:16:00,0,Balanced Extra Trees,0.2226178763245312,False,True
+1501,2008-10-14 14:07:00,0,Balanced Extra Trees,0.1766270555500949,False,True
+1502,2008-10-14 14:15:00,0,Balanced Extra Trees,0.15137382544507155,False,True
+1503,2008-10-14 14:43:00,0,Balanced Extra Trees,0.21987984220172777,False,True
+1504,2008-10-14 17:36:00,0,Balanced Extra Trees,0.18935223417901997,False,True
+1505,2008-10-14 19:15:00,0,Balanced Extra Trees,0.17975487550795236,False,True
+1506,2008-10-14 20:01:00,0,Balanced Extra Trees,0.23762763300354223,False,True
+1507,2008-10-14 20:30:00,0,Balanced Extra Trees,0.19853099365044174,False,True
+1508,2008-10-14 20:48:00,0,Balanced Extra Trees,0.20999825252982018,False,True
+1509,2008-10-14 21:36:00,0,Balanced Extra Trees,0.2350065628450768,False,True
+1510,2008-10-14 23:07:00,0,Balanced Extra Trees,0.19829206676231426,False,True
+1511,2008-10-15 00:03:00,0,Balanced Extra Trees,0.2142549268075025,False,True
+1512,2008-10-15 00:27:00,0,Balanced Extra Trees,0.17268976122396093,False,True
+1513,2008-10-15 00:47:00,0,Balanced Extra Trees,0.18664399692207156,False,True
+1514,2008-10-15 01:52:00,0,Balanced Extra Trees,0.20535950566942932,False,True
+1515,2008-10-15 01:52:00,0,Balanced Extra Trees,0.20161255391028085,False,True
+1516,2008-10-15 01:52:00,0,Balanced Extra Trees,0.21536162897215477,False,True
+1517,2008-10-15 02:40:00,0,Balanced Extra Trees,0.21937608269022357,False,True
+1518,2008-10-15 02:40:00,0,Balanced Extra Trees,0.18473102262985142,False,True
+1519,2008-10-15 02:42:00,1,Balanced Extra Trees,0.21992154486015783,False,True
+1520,2008-10-15 03:24:00,0,Balanced Extra Trees,0.23176376197352885,False,True
+1521,2008-10-15 04:08:00,0,Balanced Extra Trees,0.22520632954816885,False,True
+1522,2008-10-15 05:13:00,0,Balanced Extra Trees,0.2260016070286236,False,True
+1523,2008-10-15 05:16:00,0,Balanced Extra Trees,0.21670238783743276,False,True
+1524,2008-10-15 06:49:00,0,Balanced Extra Trees,0.1735333596799434,False,True
+1525,2008-10-15 07:36:00,0,Balanced Extra Trees,0.20070133063172174,False,True
+1526,2008-10-15 07:55:00,0,Balanced Extra Trees,0.2130363626248683,False,True
+1527,2008-10-15 08:21:00,0,Balanced Extra Trees,0.2144667196626072,False,True
+1528,2008-10-15 09:11:00,0,Balanced Extra Trees,0.1959791569748318,False,True
+1529,2008-10-15 10:00:00,0,Balanced Extra Trees,0.14645131782840665,False,True
+1530,2008-10-15 12:53:00,0,Balanced Extra Trees,0.28845376749636004,True,True
+1531,2008-10-15 13:14:00,0,Balanced Extra Trees,0.16983693296307484,False,True
+1532,2008-10-15 13:16:00,0,Balanced Extra Trees,0.18127923905510676,False,True
+1533,2008-10-15 14:08:00,0,Balanced Extra Trees,0.24399592552585853,False,True
+1534,2008-10-15 15:11:00,0,Balanced Extra Trees,0.14956744696055574,False,True
+1535,2008-10-15 16:24:00,0,Balanced Extra Trees,0.1976741354011143,False,True
+1536,2008-10-15 17:19:00,0,Balanced Extra Trees,0.24935057279973027,False,True
+1537,2008-10-15 18:16:00,0,Balanced Extra Trees,0.1642816141228835,False,True
+1538,2008-10-15 19:15:00,0,Balanced Extra Trees,0.1967590919164092,False,True
+1539,2008-10-15 19:24:00,0,Balanced Extra Trees,0.17240382549034022,False,True
+1540,2008-10-15 21:44:00,0,Balanced Extra Trees,0.14936398531345446,False,True
+1541,2008-10-15 22:45:00,0,Balanced Extra Trees,0.18443743419589234,False,True
+1542,2008-10-15 22:54:00,0,Balanced Extra Trees,0.23120646699155217,False,True
+1543,2008-10-15 23:00:00,0,Balanced Extra Trees,0.16874362933905748,False,True
+1544,2008-10-15 23:45:00,0,Balanced Extra Trees,0.19575696726739647,False,True
+1545,2008-10-16 02:16:00,0,Balanced Extra Trees,0.1974477727729469,False,True
+1546,2008-10-16 02:16:00,0,Balanced Extra Trees,0.17384700876780074,False,True
+1547,2008-10-16 02:17:00,0,Balanced Extra Trees,0.19910509239577376,False,True
+1548,2008-10-16 02:22:00,0,Balanced Extra Trees,0.12678401531922043,False,True
+1549,2008-10-16 02:55:00,0,Balanced Extra Trees,0.2111549847590444,False,True
+1550,2008-10-16 03:56:00,0,Balanced Extra Trees,0.20423875692786525,False,True
+1551,2008-10-16 04:02:00,0,Balanced Extra Trees,0.15246946267323136,False,True
+1552,2008-10-16 04:02:00,0,Balanced Extra Trees,0.1599182949281389,False,True
+1553,2008-10-16 04:04:00,0,Balanced Extra Trees,0.1437760372124704,False,True
+1554,2008-10-16 04:47:00,0,Balanced Extra Trees,0.19639483007594988,False,True
+1555,2008-10-16 04:50:00,0,Balanced Extra Trees,0.23215272506896747,False,True
+1556,2008-10-16 04:54:00,0,Balanced Extra Trees,0.2113175173187176,False,True
+1557,2008-10-16 05:08:00,0,Balanced Extra Trees,0.22277273485635096,False,True
+1558,2008-10-16 05:13:00,0,Balanced Extra Trees,0.18351549770258344,False,True
+1559,2008-10-16 05:44:00,0,Balanced Extra Trees,0.17489839960642076,False,True
+1560,2008-10-16 05:58:00,0,Balanced Extra Trees,0.13424830357737716,False,True
+1561,2008-10-16 15:02:00,0,Balanced Extra Trees,0.1458562898519756,False,True
+1562,2008-10-16 15:13:00,0,Balanced Extra Trees,0.21667525964760387,False,True
+1563,2008-10-16 20:49:00,0,Balanced Extra Trees,0.17131041659101734,False,True
+1564,2008-10-17 05:26:00,0,Balanced Extra Trees,0.15529980528888918,False,True
+1565,2008-10-17 06:01:00,0,Balanced Extra Trees,0.21780072100171874,False,True
+1566,2008-10-17 06:07:00,0,Balanced Extra Trees,0.20390891776810927,False,True
