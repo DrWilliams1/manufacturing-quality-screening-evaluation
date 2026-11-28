@@ -1,0 +1,8 @@
+# Exact local validation environment (Python 3.12.14).
+# On Databricks, use built-in Spark; never install pyspark there.
+pandas==2.2.3
+numpy==2.3.5
+scikit-learn==1.8.0
+matplotlib==3.10.8
+scipy==1.17.0
+threadpoolctl==3.6.0

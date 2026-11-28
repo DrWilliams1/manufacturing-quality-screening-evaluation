@@ -1,0 +1,25 @@
+{
+  "method": "Sequential real IPython cell execution with local Apache Spark and CPU scikit-learn",
+  "executed_code_cells": 10,
+  "elapsed_seconds": 7.286,
+  "databricks_workspace_execution": false,
+  "persistent_service_writes": false,
+  "environment": {
+    "python": "3.12.14",
+    "spark": "4.0.1",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "scikit_learn": "1.8.0",
+    "scipy": "1.17.0",
+    "seed": 42
+  },
+  "checks": [
+    "archive and original-member SHA256",
+    "row and target counts",
+    "Spark count and missingness parity",
+    "calendar partitions and timestamp ties",
+    "train-only fitted medians",
+    "validation review-budget constraint",
+    "row-level test export and confusion parity"
+  ]
+}

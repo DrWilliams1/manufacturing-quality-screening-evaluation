@@ -1,0 +1,23 @@
+{
+  ".gitignore": "ddfb00782ee48870f6ec93b706477b3b55c1db96bf96973ddb95f3a51f993b8e",
+  "DATA_ATTRIBUTION.md": "99b184169a3d65b29dc10541ab0b20a3d48b4940241af17a7a3a9ec3a595a8c1",
+  "LICENSE": "32b4961a2f91ca79ac6054c360a5451a704e3729d37a6270e2c053d55017873e",
+  "Manufacturing_Quality_Screening_Databricks.ipynb": "2a3104ec4a7138da1ab22fa5e9c6751fc55cb06409768eff88e8d936f5b2cca6",
+  "Manufacturing_Quality_Screening_Databricks.py": "7114de46435bf04a07be31c462bade2ce5b549e0d3fd68dd052a5506cbe39812",
+  "README.md": "325df46a4957c737b943351eb2d00a05dfd0aef6762716dceb24dc08ef9855b3",
+  "data/secom.zip": "eea568baf3c2229096d7d294cf0b096b5502bd96d92c0b80a65b84714059be8e",
+  "requirements-local.txt": "0d163d1f17f2914610864c938c46cd4ceed55c9ffaf0903e23af768fca4fa7de",
+  "requirements-tested.txt": "7f40282b8fbc7a2cccc3832c27c31c37938ec3b777a68b42ff20f4fa7a411f43",
+  "results/configuration.json": "e5ba95729ea338a91c087cff0a229939c3bebd6757373b94135307eb5c469399",
+  "results/data_quality.png": "4768f58fc5bccc149e99a59e59037f23120150335b1f5de14db4ce6517c1c267",
+  "results/environment.json": "4c1327ee5973147cfc6c64b0d421250f27bf1b8a1d3e2ea15b46a8ac5a1ed483",
+  "results/feature_audit.csv": "3c1efe84005368993d925f9afe191fe4ee87abc8fcf9b58ef60b2947bea36114",
+  "results/quality_screening_results.png": "6edcb9811c736bc1c970e955e2507c85708fab18e7d5c7e3f4eebe496fe6f314",
+  "results/selected_model_errors.csv": "dc82174c3e00335e032d82727b8f46bb8d17d850dec31d24ff34b9d808ef8ac9",
+  "results/split_summary.csv": "6a8a92c3cec7a82e6281432e8526d8bbd377566fc129efc37dffd078d3aa2e44",
+  "results/test_metrics.csv": "0f03047a086c8934e7d882fdb11387ce0102ed0e3d298aa6d1f6aa889f1af8f6",
+  "results/test_predictions.csv": "d4b47985dca2b2614834ed6b474ea14b5a4363398c40a3d5f50533a390d8d21b",
+  "results/validation_metrics.csv": "18cc1b4e6860cc7a4b857a1c05fcdc6d4beb21b7b218e546f37ba6b7e4d192a6",
+  "run_local.py": "ae5bfbb45f1f0ee3f2e2f3bd1dc38cb7ef8372fe2aafb225acaed3f19b3050d2",
+  "validation.json": "9fa8261c888259a6079242c80d8ce8b94ea170a2584ebc217674375f25e6ceba"
+}
